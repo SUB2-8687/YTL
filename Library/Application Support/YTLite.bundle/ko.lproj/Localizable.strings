@@ -1,1070 +1,2009 @@
-/* Account section */
-"Account" = "계정";
-"SkipLogInAlert" = "로그인 알림 숨기기";
-"LogIn" = "로그인";
-"ManageAccount" = "계정 관리";
-"AccessDenied" = "접근 거부됨";
-"LogOut" = "로그아웃";
-"LogOutTitle" = "로그아웃";
-"LogOutMessage" = "계속하시겠습니까?";
-"FeaturesNotActivated" = "로그인되어 있지 않습니다. YouTube Plus 기능을 이용하려면 활성화된 구독 계정으로 로그인하세요.";
-
-/* Account status */
-"Access.Status" = "구독 상태";
-"Access.Active" = "활성";
-"Access.AccountRequired" = "계정 필요";
-"Access.LogIn" = "로그인";
-"Access.DeviceLimit" = "기기 등록 한도 도달";
-"Access.DeviceNotRegistered" = "기기가 연결되어 있지 않음";
-"Access.InsufficientPlan" = "구독 등급이 부족함";
-"Access.NotFound" = "계정을 찾을 수 없음";
-"Access.AppNotFound" = "앱이 등록되지 않음";
-"Access.SignInAgain" = "다시 로그인";
-"Access.RequestError" = "요청 오류";
-
-/* Main section */
-"Main" = "메인";
-"Search" = "검색";
-
-/* Downloading options */
-"Downloading" = "다운로드";
-"DownloadManager" = "다운로드 관리자";
-"DownloadManagerDesc" = "플레이어 하단의 \"오프라인 저장\" 버튼을 다운로드 관리자로 대체합니다. 동영상, 오디오, 썸네일 이미지 다운로드 및 동영상 정보 복사가 가능합니다.";
-"ReplaceDownloadMenu" = "메뉴의 \"다운로드\" 교체";
-"ReplaceDownloadMenuDesc" = "기본 다운로드 창 대신 YTPlus 다운로드 양식을 엽니다.";
-"PostManager" = "게시물 정보 저장";
-"PostManagerDesc" = "길게 탭하여 게시물 텍스트를 복사하거나 이미지로 저장할 수 있습니다.";
-"SaveProfilePhoto" = "프로필 사진 저장";
-"SaveProfilePhotoDesc" = "길게 탭하여 프로필 사진을 사진 앱에 저장합니다.";
-"CommentManager" = "댓글 정보 저장";
-"CommentManagerDesc" = "길게 탭하여 댓글 텍스트를 복사하거나 이미지로 저장할 수 있습니다.";
-
-"YtlButtonPosition" = "다운로드 버튼 위치";
-"UnderPlayer" = "플레이어 하단";
-"Overlay" = "오버레이";
-"Both" = "둘 다";
-
-"PostDownloadAction" = "저장 위치...";
-"PostDownloadDesc" = "동영상 다운로드가 완료되면 선택한 동작이 실행됩니다.";
-"SaveToDownloads" = "다운로드";
-"SaveToPhotos" = "사진 앱에 저장";
-"Share" = "공유";
-"SaveToPrivate" = "비공개 섹션";
-"Copy" = "복사";
-"Ask" = "매번 묻기";
-"DownloadCompleted" = "다운로드 완료";
-
-"PreferredAudio" = "기본 오디오 트랙";
-"Selected" = "선택";
-"English" = "영어";
-"SelectAudioTrack" = "오디오 트랙 선택";
-"EnglishNotFound" = "영어 오디오 트랙을 찾을 수 없습니다.";
-
-"Audios" = "오디오";
-"AudioDRC" = "안정적인 볼륨 우선";
-"AudioDRCDesc" = "사용 가능한 경우 다운로드 관리자가 안정적인 볼륨(다이나믹 레인지 압축)의 오디오를 우선적으로 선택합니다.";
-
-"CaptionsAndThumbnails" = "자막 및 썸네일";
-"EmbedThumbnailsToVideos" = "썸네일 삽입";
-"EmbedThumbnailsToVideosDesc" = "동영상의 썸네일을 메타데이터 썸네일로 삽입합니다.";
-"EmbedCapsToVideos" = "자막 삽입";
-"EmbedCapsToVideosDesc" = "선택한 자막을 동영상에 삽입합니다.";
-"EmbedAutoGenCaps" = "자동생성/번역 자막";
-"EmbedAutoGenCapsDesc" = "자동생성, 번역 및 자동 번역 자막을 자막 목록에 추가합니다.";
-"DownloadCaptions" = "자막 다운로드";
-"SelectCaption" = "자막 선택";
-"Translated" = "번역됨";
-"TranslatedAutoGen" = "자동 번역됨";
-
-/* Nav bar options */
-"Navbar" = "탐색 바";
-"RemoveCast" = "캐스트 버튼 숨기기";
-"RemoveCastDesc" = "탐색 바에서 캐스트(화면 전송) 버튼을 숨깁니다.";
-"RemoveNotifications" = "알림 버튼 숨기기";
-"RemoveNotificationsDesc" = "탐색 바에서 알림 버튼을 숨깁니다.";
-"RemoveMessages" = "메시지 버튼 숨기기";
-"RemoveMessagesDesc" = "탐색 바에서 메시지 버튼을 숨깁니다.";
-"RemoveSearch" = "검색 버튼 숨기기";
-"RemoveSearchDesc" = "탐색 바에서 검색 버튼을 숨깁니다.";
-"RemoveVoiceSearch" = "음성 검색 버튼 숨기기";
-"RemoveVoiceSearchDesc" = "탐색 바에서 음성 검색 버튼을 숨깁니다.";
-"StickyNavbar" = "탐색 바 고정";
-"StickyNavbarDesc" = "아래로 스크롤할 때 탐색 바가 항상 표시되도록 고정합니다.";
-"NoSubbar" = "카테고리 바 숨기기";
-"NoSubbarDesc" = "탐색 바 아래의 카테고리 바(전체, 새로운 맞춤 동영상, 라이브 등)를 숨깁니다.";
-"LogoImage" = "로고 이미지";
-"LogoImageDesc" = "탐색 바의 YouTube 로고를 선택한 이미지로 교체합니다.";
-"NoLogo" = "로고 제거";
-
-/* Feed options */
-"Feed" = "피드";
-"RemoveAds" = "광고 제거";
-"RemoveAdsDesc" = "앱 내 광고를 제거합니다.";
-"HideShorts" = "Shorts 동영상 숨기기";
-"HideShortsDesc" = "홈 탭, 추천 동영상 등에서 Shorts 동영상을 숨깁니다.";
-"KeepSubsShorts" = "구독 탭에서 Shorts 유지";
-"KeepSubsShortsDesc" = "구독 탭에서 Shorts가 제거되지 않도록 합니다.";
-"RemoveCommunityPosts" = "커뮤니티 게시물 제거";
-"RemoveCommunityPostsDesc" = "피드에서 커뮤니티 게시물을 제거합니다.";
-"RemoveMixPlaylists" = "믹스 제거";
-"RemoveMixPlaylistsDesc" = "피드에서 YouTube가 생성한 믹스 재생목록을 제거합니다.";
-"RemovePlaylists" = "재생목록 제거";
-"RemovePlaylistsDesc" = "피드에서 재생목록 카드를 제거합니다.";
-"KeepPlaylistsInSubscriptions" = "구독 탭에 재생목록 유지";
-"KeepPlaylistsInSubscriptionsDesc" = "구독 탭에서 재생목록이 제거되지 않도록 합니다.";
-"RemoveLiveVids" = "라이브 동영상 제거";
-"RemoveLiveVidsDesc" = "홈 탭에서 라이브 동영상을 제거합니다.";
-"RemoveUpcomingLives" = "예정된 라이브 스트림 제거";
-"RemoveUpcomingLivesDesc" = "피드에서 예정된 스트림 공지를 제거합니다.";
-"RemoveHorizontalFeeds" = "가로형 섹션 제거";
-"RemoveHorizontalFeedsDesc" = "홈 탭의 모든 가로형 섹션(뉴스, 다시 시청하기, 게시물 모음 등)을 제거합니다.";
-"RemoveMoreTopics" = "\"다른 주제 더 살펴보기\" 제거";
-"RemoveMoreTopicsDesc" = "피드에서 \"다른 주제 더 살펴보기\"를 제거합니다.";
-"RemovePlayables" = "YouTube 게임 룸 제거";
-"RemovePlayablesDesc" = "피드에서 YouTube 게임 룸(미니 게임)을 제거합니다.";
-"RemoveMembersOnly" = "멤버 전용 동영상 제거";
-"RemoveMembersOnlyDesc" = "피드에서 채널 멤버 전용 동영상을 제거합니다.";
-"FixAlbums" = "앨범 아트 수정";
-"FixAlbumsDesc" = "러시아 사용자의 앨범 아트 표시 문제를 수정합니다.";
-
-/* Player options */
-"Player" = "플레이어";
-"PlaybackQualityOnWiFi" = "Wi-Fi 이용 시 동영상 화질";
-"PlaybackQualityOnWiFiDesc" = "Wi-Fi 연결 시 선택한 화질을 자동으로 적용합니다.";
-"PlaybackQualityOnCellular" = "모바일 네트워크 이용 시 동영상 화질";
-"PlaybackQualityOnCellularDesc" = "모바일 데이터 연결 시 선택한 화질을 자동으로 적용합니다.";
-
-"PreferredCaptions" = "기본 자막";
-"Original" = "원본";
-"Custom" = "직접 선택";
-"CustomAudioTrack" = "선택한 오디오 트랙";
-"CustomAudioTrackDesc" = "재생 시 사용할 기본 오디오 트랙 언어를 지정합니다. (지원되는 경우)";
-"IgnoreAutoDub" = "자동 더빙 트랙 무시";
-"IgnoreAutoDubDesc" = "기본 언어 트랙이 자동 더빙인 경우 수동 선택을 건너뜁니다.";
-"CustomCaptions" = "선택한 자막";
-"CustomCaptionsDesc" = "표시할 기본 자막 언어를 지정합니다. (지원되는 경우)";
-"AddLanguage" = "언어 추가";
-"AutoGenCaps" = "자동생성 자막";
-"AutoGenCapsDesc" = "선택한 자막을 찾을 수 없는 경우 YouTube Plus가 원본 자막의 번역 또는 자동생성 자막의 번역을 선택하려 시도합니다.";
-"CaptionsIfNoAudio" = "선호하는 오디오가 없는 경우 자막";
-"CaptionsIfNoAudioDesc" = "동영상에 사용자의 언어로 된 오디오 트랙이 없는 경우, 선택한 언어의 자막이 켜집니다.";
-"FixPlayback" = "재생 문제 해결";
-"FixPlaybackDesc" = "구형 기기 및 사이드로드된 앱에서 재생 문제를 해결하는 데 도움을 줍니다. 동영상이 정상적으로 재생되는 경우 끄는 것이 좋습니다.";
-"FixPlayback.Enabled" = "재생에 실패하여 재생 문제 해결 기능이 켜졌습니다. 플레이어 설정에서 끌 수 있습니다.";
-"FixPlayback.TurnOff" = "지금 끄기";
-"NoSharePlayPrompt" = "SharePlay 제안 안 함";
-"NoSharePlayPromptDesc" = "FaceTime 통화 중 시청할 때 YouTube에서 SharePlay 시작을 묻지 않습니다. 다른 사람이 시작한 SharePlay에는 계속 참여할 수 있습니다.";
-
-"Player.Interface" = "인터페이스";
-"SleepTimer" = "취침 타이머";
-"SleepTimerDesc" = "오버레이와 탭 바 길게 누르기 메뉴에 취침 타이머 버튼을 표시합니다.";
-"SpeedControls" = "재생 속도 조절";
-"SpeedControlsDesc" = "오버레이에 재생 속도 조절 버튼을 표시합니다.";
-"MuteButton" = "음소거 버튼";
-"MuteButtonDesc" = "오버레이에 음소거/음소거 해제 버튼을 표시합니다.";
-"LockButton" = "잠금 버튼";
-"LockButtonDesc" = "오버레이 화면을 잠그고 전체화면 모드로 전환하는 버튼을 표시합니다.";
-"OverlayButtonsOrder" = "오버레이 버튼 순서";
-"OverlayButtonsOrderDesc" = "플레이어 오버레이에 표시되는 YTPlus 버튼의 순서를 설정합니다.";
-"ResetOrder" = "순서 초기화";
-"Player.ButtonsFirstRow" = "첫 번째 줄 버튼";
-"Player.ButtonsSecondRow" = "두 번째 줄 버튼";
-"LoopButton" = "반복 버튼";
-"LoopButtonDesc" = "현재 동영상을 반복 재생하는 버튼을 표시합니다.";
-"FullscreenButton" = "오른쪽 방향 전체화면";
-"FullscreenButtonDesc" = "회전 잠금이 켜져 있어도 YouTube 기본 버튼과 반대 방향으로 회전하는 전체화면 버튼을 추가합니다.";
-"PiPButton" = "화면 속 화면(PiP) 버튼";
-"PiPButtonDesc" = "화면 최소화를 위한 화면 속 화면(PiP) 켜기/끄기 버튼을 표시합니다.";
-"HideOverlayTitle" = "동영상 제목 숨기기";
-"HideOverlayTitleDesc" = "전체화면 오버레이에서 동영상 제목을 숨깁니다.";
-"HideAutoplay" = "자동재생 스위치 숨기기";
-"HideAutoplayDesc" = "오버레이에서 자동재생 스위치를 숨깁니다.";
-"HideSubs" = "자막 버튼 숨기기";
-"HideSubsDesc" = "오버레이에서 자막 버튼을 숨깁니다.";
-"HidePrevNext" = "이전/다음 버튼 숨기기";
-"HidePrevNextDesc" = "오버레이에서 이전/다음 동영상 버튼을 숨깁니다.";
-"ReplacePrevNext" = "빨리 감기/되감기 버튼";
-"ReplacePrevNextDesc" = "오버레이의 이전/다음 동영상 버튼을 빨리 감기/되감기 버튼으로 교체합니다.";
-"FullscreenToTheLeft" = "왼쪽 회전 시 전체화면";
-"FullscreenToTheLeftDesc" = "전체화면 모드가 기본(오른쪽) 대신 왼쪽 방향으로 회전합니다.";
-"PortraitFullscreen" = "세로 전체화면 모드";
-"PortraitFullscreenDesc" = "세로 방향 전체화면 모드를 지원합니다.";
-"ClassicQuality" = "클래식 화질 선택";
-"ClassicQualityDesc" = "이전 동영상 화질 선택 메뉴를 복원합니다.";
-"NoDarkBg" = "어두운 배경 제거";
-"NoDarkBgDesc" = "오버레이의 어두운 배경을 제거합니다.";
-"NoEndScreenCards" = "최종 화면 숨기기";
-"NoEndScreenCardsDesc" = "동영상 끝부분의 최종 화면(썸네일)을 숨깁니다.";
-"NoAutonavEndScreenCards" = "자동재생 최종 화면 숨기기";
-"NoAutonavEndScreenCardsDesc" = "재생 종료 후 다음에 볼 수 있는 동영상을 보여주는 화면을 숨깁니다. 이 옵션을 활성화하면 자동재생도 꺼집니다.";
-"NoFullscreenActions" = "전체화면 액션 비활성화";
-"NoFullscreenActionsDesc" = "전체화면 모드에서 액션 패널을 비활성화합니다.";
-"NoMoreVideosButton" = "동영상 더보기 버튼 숨기기";
-"NoMoreVideosButtonDesc" = "전체화면 모드에서 동영상 더보기 버튼을 숨깁니다.";
-"NoHudMsgs" = "스낵 바 비활성화";
-"NoHudMsgsDesc" = "YouTube의 화면 HUD 메시지 표시를 차단합니다.";
-"PersistentProgressBar" = "항상 진행 바 표시";
-"PersistentProgressBarDesc" = "플레이어에서 항상 진행 바를 표시합니다.";
-"RedProgressBar" = "빨간색 진행 바";
-"RedProgressBarDesc" = "빨간색 진행 바를 복원합니다.";
-"StockVolumeHUD" = "시스템 볼륨 HUD";
-"StockVolumeHUDDesc" = "전체화면에서 시스템 볼륨 HUD를 표시합니다.";
-"NoRelatedVids" = "오버레이 관련 동영상 숨기기";
-"NoRelatedVidsDesc" = "위로 스와이프하면 표시되는 오버레이의 관련 동영상을 제거합니다.";
-"NoPromotionCards" = "유료 프로모션 카드 숨기기";
-"NoPromotionCardsDesc" = "유료 프로모션이 포함된 동영상의 \"유료 광고 포함\" 카드를 숨깁니다.";
-"NoWatermarks" = "워터마크 숨기기";
-"NoWatermarksDesc" = "플레이어에서 채널 워터마크를 숨깁니다.";
-"DisableAmbientMode" = "앰비언트 모드 비활성화";
-"DisableAmbientModeDesc" = "플레이어 및 플레이어 하단 영역의 앰비언트 모드를 비활성화합니다.";
-"VideoEndTime" = "재생 종료 시간 표시";
-"VideoEndTimeDesc" = "플레이어 바에 동영상 재생 종료 시간을 추가합니다.";
-"24hrFormat" = "24시간 형식";
-"24hrFormatDesc" = "종료 시간을 24시간 형식으로 표시합니다.";
-"NoRelatedWatchNexts" = "플레이어 하단 동영상 모두 숨기기";
-"NoRelatedWatchNextsDesc" = "플레이어 하단의 모든 동영상을 숨기고 동영상 정보와 댓글 섹션만 표시합니다.";
-"RemoveInlineComment" = "인라인 댓글 제거";
-"RemoveInlineCommentDesc" = "플레이어 하단의 댓글 섹션을 제거합니다.";
-"NoSubUnderPlayer" = "\"구독\" 버튼 제거";
-"NoSubUnderPlayerDesc" = "플레이어 하단의 \"구독\" 버튼을 제거합니다.";
-"PlayerNoShare" = "\"공유\" 버튼 제거";
-"PlayerNoShareDesc" = "플레이어 하단의 \"공유\" 버튼을 제거합니다.";
-"PlayerNoThanks" = "\"Thanks\" 버튼 제거";
-"PlayerNoThanksDesc" = "플레이어 하단의 \"Thanks\" 버튼을 제거합니다.";
-"PlayerNoRemix" = "\"리믹스\" 버튼 제거";
-"PlayerNoRemixDesc" = "플레이어 하단의 \"리믹스\" 버튼을 제거합니다.";
-"PlayerNoDownload" = "\"오프라인 저장\" 버튼 제거";
-"PlayerNoDownloadDesc" = "플레이어 하단의 \"오프라인 저장\" 버튼을 제거합니다.";
-"PlayerNoClip" = "\"클립\" 버튼 제거";
-"PlayerNoClipDesc" = "플레이어 하단의 \"클립\" 버튼을 제거합니다.";
-"PlayerNoSave" = "\"저장\" 버튼 제거";
-"PlayerNoSaveDesc" = "플레이어 하단의 \"저장\" 버튼을 제거합니다.";
-"PlayerNoReport" = "\"신고\" 버튼 제거";
-"PlayerNoReportDesc" = "플레이어 하단의 \"신고\" 버튼을 제거합니다.";
-"PlayerNoHype" = "\"Hype\" 버튼 제거";
-"PlayerNoHypeDesc" = "플레이어 하단의 \"Hype\" 버튼을 제거합니다.";
-"PlayerNoAsk" = "\"질문하기\" 버튼 제거";
-"PlayerNoAskDesc" = "플레이어 아래의 \"질문하기\" 버튼을 제거합니다.";
-"PlayerNoStopAds" = "\"광고 삭제\" 버튼 제거";
-"PlayerNoStopAdsDesc" = "플레이어 하단의 \"광고 삭제\" 버튼을 제거합니다.";
-"OpenVidsInYTPlus" = "동영상을 YTPlus 플레이어로 열기";
-"OpenVidsInYTPlusDesc" = "피드의 동영상을 YTPlus 플레이어로 엽니다.";
-
-"ProgressBarStyle" = "진행 바 스타일";
-"SolidColor" = "단색";
-"Gradient" = "그라데이션";
-"MainColor" = "기본 색상";
-"GradientColor" = "그라데이션 강조 색상";
-"ScrubberColor" = "스크러버 색상";
-
-"Player.Actions" = "액션";
-"DefaultPlaybackRate" = "기본 재생 속도";
-"DefaultPlaybackRateDesc" = "기본 재생 속도를 변경합니다.";
-"BackgroundPlayback" = "백그라운드 재생";
-"BackgroundPlaybackDesc" = "백그라운드 재생을 활성화합니다.";
-"Miniplayer" = "미니 플레이어 활성화";
-"MiniplayerDesc" = "어린이 대상 동영상 등 기본적으로 미니 플레이어를 지원하지 않는 동영상에서도 미니 플레이어를 활성화합니다.";
-"DisableAutoplay" = "자동재생 비활성화";
-"DisableAutoplayDesc" = "동영상 열기 후 자동 재생을 막습니다.";
-"DisableAutoCaptions" = "자동 자막 비활성화";
-"DisableAutoCaptionsDesc" = "자막 자동 활성화를 막습니다.";
-"NoContentWarning" = "콘텐츠 경고 건너뛰기";
-"NoContentWarningDesc" = "민감한 콘텐츠 경고 메시지를 건너뜁니다.";
-"NoHints" = "힌트 비활성화";
-"NoHintsDesc" = "재생 중 오른쪽 상단에 표시되는 크리에이터 힌트를 비활성화합니다.";
-"AutoFullscreen" = "전체화면으로 재생";
-"AutoFullscreenDesc" = "동영상을 자동으로 전체화면 모드로 재생합니다.";
-"ExitFullscreen" = "재생 종료 시 전체화면 해제";
-"ExitFullscreenDesc" = "동영상 재생 종료 시 전체화면 모드를 해제합니다.";
-"SuppressUnmute" = "볼륨 버튼으로 미리보기 음소거 해제 방지";
-"SuppressUnmuteDesc" = "볼륨 버튼으로 인라인 미리보기의 음소거가 해제되지 않도록 합니다.";
-
-"Player.ControlCenter" = "제어 센터";
-"RcSkipBackward" = "뒤로 건너뛰기";
-"RcSkipBackwardDesc" = "제어 센터의 이전 트랙 버튼을 지정한 초 단위로 뒤로 건너뛰기 버튼으로 교체합니다.";
-"RcSkipForward" = "앞으로 건너뛰기";
-"RcSkipForwardDesc" = "제어 센터의 다음 트랙 버튼을 지정한 초 단위로 앞으로 건너뛰기 버튼으로 교체합니다.";
-
-"Player.Gestures" = "제스처";
-"CompactToast" = "간결한 토스트";
-"CompactToastDesc" = "플레이어 제스처에 간결한 스타일의 토스트를 표시합니다.";
-"LeftSideGesture" = "왼쪽 제스처";
-"LeftSideGestureDesc" = "화면 왼쪽에서 위아래로 스와이프하여 선택한 설정을 조절합니다.";
-"RightSideGesture" = "오른쪽 제스처";
-"RightSideGestureDesc" = "화면 오른쪽에서 위아래로 스와이프하여 선택한 설정을 조절합니다.";
-"ActivationAreaWidth" = "제스처 활성화 너비";
-"ActivationAreaWidthDesc" = "화면 좌우의 제스처 인식 영역(픽셀)을 설정합니다.\n\n최대값은 화면 너비의 1/3입니다.\n\n플레이어를 최소화하거나 확장할 때 제스처가 실수로 활성화되는 것을 방지하려면 이 값을 조정하세요.";
-"HoldToSpeed" = "길게 눌러 빠르게 재생";
-"HoldToSpeedDesc" = "플레이어를 길게 눌렀을 때 적용될 재생 속도를 설정합니다.\n\n표준: 0.25배~5배 (고정 단계)\n확장: 0.25배~10배 (0.05배 단계)";
-"Standard" = "표준";
-"Extended" = "확장";
-"AdjustWithFinger" = "제스처로 속도 조절";
-"AdjustWithFingerDesc" = "플레이어를 길게 누른 상태에서 손가락을 위아래로 움직여 재생 속도를 조절합니다.";
-"PreserveSpeed" = "속도 고정";
-"PreserveSpeedDesc" = "제스처 완료 후 조절된 속도를 유지합니다.";
-"SeekAnywhere" = "스와이프로 탐색";
-"SeekAnywhereDesc" = "좌우 스와이프로 재생 위치를 조절합니다.";
-"SeekAnywhereFeed" = "피드 플레이어에서 탐색";
-"SeekAnywhereFeedDesc" = "피드 동영상에서 좌우 스와이프로 재생 위치를 조절합니다.";
-"SeekMethod" = "탐색 방식";
-"SeekMethodDesc" = "독립형: 전체 동영상 길이에 걸쳐 자유롭고 빠르게 탐색합니다. 탐색 감도만 적용됩니다.\n\n길이 비례형: 동영상 길이와 탐색 감도에 따라 스크롤 강도가 달라집니다. 긴 동영상에서 큰 구간을 건너뛰는 것을 방지하는 데 유용합니다.";
-"Independent" = "독립형";
-"DurationBased" = "길이 비례형";
-"SeekSensitivity" = "탐색 감도";
-"TapToSeek" = "탭으로 탐색";
-"TapToSeekDesc" = "진행 바를 탭하여 원하는 위치로 빠르게 이동합니다.";
-"TwoFingerTapToPause" = "두 손가락으로 일시정지";
-"TwoFingerTapToPauseDesc" = "두 손가락으로 화면을 탭하여 재생/일시정지합니다.";
-"TwoFingerPanToBrightness" = "밝기 조절";
-"TwoFingerPanToBrightnessDesc" = "두 손가락으로 위아래로 슬라이드하여 화면 밝기를 조절합니다.";
-"CopyWithTimestamp" = "타임스탬프 링크 복사";
-"CopyWithTimestampDesc" = "일시정지 버튼을 눌러 타임스탬프가 포함된 링크를 클립보드에 복사합니다.";
-"PauseOnOverlay" = "오버레이 표시 시 일시정지";
-"PauseOnOverlayDesc" = "오버레이가 나타나면 재생을 일시정지합니다.";
-"DontSnap2Chapter" = "챕터 스냅 비활성화";
-"DontSnap2ChapterDesc" = "두 번 탭 제스처로 다음 에피소드로 건너뛰는 기능을 비활성화합니다.";
-"NoTwoFingerSnapToChapter" = "두 손가락 두 번 탭 비활성화";
-"NoTwoFingerSnapToChapterDesc" = "두 손가락으로 두 번 탭하여 챕터로 이동하는 제스처를 비활성화합니다.";
-"NoFreeZoom" = "자유 확대 제스처 비활성화";
-"NoFreeZoomDesc" = "새로운 자유 확대 제스처를 비활성화합니다.";
-"NoDoubleTap2Seek" = "두 번 탭 탐색 비활성화";
-"NoDoubleTap2SeekDesc" = "두 번 탭으로 탐색하는 제스처를 비활성화합니다.";
-
-/* Shorts options */
-"Shorts" = "Shorts";
-"PlaybackMode" = "재생 완료 후 동작";
-"Loop" = "반복";
-"ScrollToNext" = "다음으로 이동";
-"Stop" = "정지";
-"AutoSkipShorts" = "Shorts 자동 건너뛰기";
-"ForceBestQuality" = "화질 고정";
-"ForceBestQualityDesc" = "Shorts 화질 선택을 비활성화하고 플레이어가 자동으로 최적의 화질을 선택하도록 합니다.";
-"ShortsOnlyMode" = "Shorts 전용 모드";
-"ShortsOnlyModeDesc" = "YouTube 기능을 Shorts 시청으로만 제한합니다.";
-"RestrictShorts" = "Shorts 제한";
-"RestrictShortsDesc" = "피드에 표시되는 Shorts 수를 10~15개로 제한합니다. 피드를 끝없이 스크롤하는 습관을 방지하는 데 유용합니다.";
-"ShortsProgress" = "진행 바 표시";
-"ShortsProgressDesc" = "Shorts 오버레이에 진행 바를 표시합니다.";
-"SpeedByLongTap" = "Shorts 재생 속도 높이기";
-"SpeedByLongTapDesc" = "화면의 특정 부분을 길게 눌러 재생 속도를 높일 수 있습니다.";
-"LeftSide" = "왼쪽";
-"RightSide" = "오른쪽";
-"BothSides" = "양쪽";
-"PinchToFullscreenShorts" = "오므려서 전체화면";
-"PinchToFullscreenShortsDesc" = "오므리기/펼치기 제스처로 오버레이 표시를 조절하여 Shorts를 전체 화면으로 볼 수 있습니다.";
-"ShortsToRegular" = "Shorts를 일반 동영상으로 재생";
-"ShortsToRegularDesc" = "Shorts 동영상을 일반 동영상으로 재생합니다.";
-"RemoveShortsPosts" = "게시물 제거";
-"RemoveShortsPostsDesc" = "피드에서 게시물을 제거합니다.";
-"RemoveShortsLive" = "라이브 동영상 제거";
-"RemoveShortsLiveDesc" = "피드에서 라이브 동영상을 제거합니다.";
-
-"ShortsInterface" = "인터페이스";
-"HideShortsProducts" = "상품 숨기기";
-"HideShortsProductsDesc" = "크리에이터가 추가한 상품 스티커를 숨깁니다.";
-"HideShortsLogo" = "Shorts 로고 숨기기";
-"HideShortsLogoDesc" = "왼쪽 상단의 Shorts 로고를 숨깁니다.";
-"HideShortsSearch" = "검색 버튼 숨기기";
-"HideShortsSearchDesc" = "Shorts 오버레이에서 검색 버튼을 숨깁니다.";
-"HideShortsMute" = "음소거 버튼 숨기기";
-"HideShortsMuteDesc" = "Shorts 상단 바에서 음소거 전환 버튼을 숨깁니다.";
-"HideShortsMore" = "더보기(⋮) 버튼 숨기기";
-"HideShortsMoreDesc" = "Shorts 오버레이에서 더보기(⋮) 버튼을 숨깁니다. 화면을 길게 눌러서도 접근할 수 있습니다.";
-
-"HideCarouselSub" = "구독 버튼 숨기기";
-"HideCarouselSubDesc" = "일시정지 상태에서 표시되는 구독 버튼을 제거합니다.";
-"HideCarouselLive" = "라이브 버튼 숨기기";
-"HideCarouselLiveDesc" = "일시정지 상태에서 표시되는 라이브 버튼을 제거합니다.";
-"HideCarouselLens" = "렌즈 버튼 숨기기";
-"HideCarouselLensDesc" = "일시정지 상태에서 표시되는 렌즈 버튼을 제거합니다.";
-"HideCarouselTrends" = "트렌드 버튼 숨기기";
-"HideCarouselTrendsDesc" = "일시정지 상태에서 표시되는 트렌드 버튼을 제거합니다.";
-"HideCarouselShop" = "쇼핑 버튼 숨기기";
-"HideCarouselShopDesc" = "일시정지 상태에서 표시되는 쇼핑 버튼을 제거합니다.";
-
-"HideShortsLike" = "좋아요 버튼 숨기기";
-"HideShortsLikeDesc" = "액션 바에서 좋아요 버튼을 제거합니다.";
-"HideShortsComments" = "댓글 버튼 숨기기";
-"HideShortsCommentsDesc" = "액션 바에서 댓글 버튼을 제거합니다.";
-"HideShortsShare" = "공유 버튼 숨기기";
-"HideShortsShareDesc" = "액션 바에서 공유 버튼을 제거합니다.";
-"HideShortsRemix" = "리믹스 버튼 숨기기";
-"HideShortsRemixDesc" = "액션 바에서 리믹스 버튼을 제거합니다.";
-"HideShortsAudioButton" = "오디오 버튼 숨기기";
-"HideShortsAudioButtonDesc" = "액션 바에서 오디오 버튼을 제거합니다.";
-"HideShortsDownload" = "다운로드 버튼 숨기기";
-"HideShortsDownloadDesc" = "액션 바에서 YouTube Plus 다운로드 버튼을 제거합니다.";
-"HideShortsSuggestion" = "추천 버튼 숨기기";
-"HideShortsSuggestionDesc" = "재생목록에 저장, Super Thanks 등 추천 버튼을 제거합니다.";
-"HideShortsSubscribe" = "구독 버튼 숨기기";
-"HideShortsSubscribeDesc" = "사용자 이름 옆의 구독 버튼을 제거합니다.";
-"HideShortsUsername" = "채널명 숨기기";
-"HideShortsUsernameDesc" = "채널 이름을 제거합니다.";
-"HideShortsDescription" = "설명 숨기기";
-"HideShortsDescriptionDesc" = "Shorts 설명을 제거합니다.";
-"HideShortsSource" = "원본 링크 버튼 숨기기";
-"HideShortsSourceDesc" = "원본 동영상 또는 다른 Shorts 동영상으로 이동하는 버튼을 제거합니다.";
-"HideShortsAudio" = "오디오 표시 숨기기";
-"HideShortsAudioDesc" = "Shorts에 사용된 오디오를 나타내는 표시를 제거합니다.";
-"HideShortsCommentBar" = "댓글 바 숨기기";
-"HideShortsCommentBarDesc" = "사용자 프로필에서 재생되는 Shorts의 댓글 바를 제거합니다.";
-
-/* Tab bar options */
-"Tabbar" = "탭 바";
-"Startup" = "시작 탭";
-"FEwhat_to_watch" = "홈";
-"FEexplore" = "탐색";
-"FEshorts" = "Shorts";
-"FEsubscriptions" = "구독";
-"FElibrary" = "내 페이지";
-"FEuploads" = "만들기";
-"FEhistory" = "시청 기록";
-"FEpost_home" = "게시물";
-"VLWL" = "나중에 볼 동영상";
-"FEhype_leaderboard" = "Hype";
-"UC-9-kyTW8ZkZNDHQJ6FgpwQ" = "음악";
-"UC4R8DWoMoI7CAwX8_LjQHig" = "라이브";
-"UCOpNcN46UbXVtpKMrmU4Abg" = "게임";
-"UCEgdi0XIXXZ-qJOFPf4JSKw" = "스포츠";
-"FEnotifications_inbox" = "알림";
-"FEytp_downloads" = "다운로드";
-
-/* Downloads tab */
-"Downloads.Select" = "선택";
-"Downloads.SelectAll" = "전체 선택";
-"Downloads.DeselectAll" = "전체 선택 해제";
-"Downloads.Selected" = "선택 항목에 대한 작업";
-"Close" = "닫기";
-"Settings" = "설정";
-"Downloads.Downloading" = "다운로드 중";
-"Downloads.All" = "전체";
-"Downloads.Videos" = "동영상";
-"Downloads.Shorts" = "Shorts";
-"Downloads.Audio" = "오디오";
-"Downloads.Playlists" = "재생목록";
-"Downloads.Private" = "비공개";
-"Downloads.Newest" = "최신순";
-"Downloads.Oldest" = "오래된순";
-"Downloads.Largest" = "큰 용량순";
-"Downloads.Smallest" = "작은 용량순";
-"Downloads.Paused" = "일시중지됨";
-"Downloads.Queued" = "대기 중…";
-"Downloads.Interrupted" = "중단됨";
-"Downloads.WaitingForConversion" = "변환 대기 중…";
-"SlowerConversion" = "느린 변환";
-"Downloads.Error.Offline" = "연결 없음";
-"Downloads.Error.Timeout" = "시간 초과";
-"Downloads.Empty" = "아직 다운로드한 항목이 없습니다.";
-"Downloads.Unlock" = "잠금 해제";
-"Downloads.UnlockReason" = "비공개 다운로드 잠금 해제";
-"Downloads.PrivateDownload" = "비공개 다운로드";
-"Downloads.Added" = "다운로드 목록에 추가됨";
-"DownloadLater" = "나중에 다운로드";
-"Downloads.SavedForLater" = "나중에 다운로드하도록 저장됨";
-"Downloads.WaitingToStart" = "시작 대기 중";
-"Downloads.Queue" = "대기열";
-"Downloads.ParallelDownloads" = "동시 다운로드";
-"Downloads.ParallelDownloadsDesc" = "한 번에 다운로드할 파일 개수입니다. 나머지는 순서를 기다립니다.";
-"Downloads.ParallelConversions" = "동시 처리";
-"Downloads.ParallelConversionsDesc" = "한 번에 병합, 자르기 또는 재인코딩할 파일 개수입니다. 여러 개를 동시에 처리하면 대개 하나씩 순서대로 처리하는 것보다 느립니다.";
-"Downloads.AlreadyDownloaded" = "이미 모두 다운로드됨";
-"Downloads.Duplicate.Video" = "이 동영상은 이미 다운로드 목록에 있습니다.";
-"Downloads.Duplicate.Playlist" = "이 재생목록은 이미 다운로드 목록에 있습니다.";
-"Downloads.Duplicate.Message" = "별도의 사본으로 저장됩니다. 계속할까요?";
-"Downloads.Duplicate.Playlist.Message" = "이미 다운로드된 파일은 건너뛰고 없는 파일만 새로 받아옵니다. 계속할까요?";
-"Downloads.StopConverting" = "변환을 중지할까요?";
-"Downloads.StopConverting.Message" = "다운로드된 동영상과 오디오는 그대로 저장하고 나중에 다시 인코딩할 수 있습니다.";
-"Downloads.SaveWithoutEncoding" = "재인코딩 없이 저장";
-"Downloads.StopOperation" = "중지";
-"Downloads.StopOperation.Message" = "파일은 그대로 유지됩니다.";
-"Downloads.Menu.Share" = "공유";
-"Downloads.Menu.SaveToPhotos" = "사진 앱에 저장";
-"Downloads.Menu.Rename" = "이름 변경";
-"Downloads.Menu.VisitChannel" = "크리에이터 프로필 방문";
-"Downloads.Menu.OpenInYouTube" = "YouTube에서 동영상 열기";
-"Downloads.Menu.OpenPlaylist" = "YouTube에서 재생목록 열기";
-"Downloads.DeletePlaylist" = "재생목록을 삭제할까요?";
-"Downloads.DeletePlaylist.Message" = "관련된 모든 다운로드가 제거됩니다.";
-"Downloads.Swipe.Playlist" = "재생목록";
-"Downloads.Menu.Reencode" = "재인코딩";
-"Downloads.Menu.MoveToPrivate" = "비공개 섹션으로 이동";
-"Downloads.Menu.MoveToPublic" = "다시 공개 섹션으로 이동";
-"Downloads.Menu.MoveTo" = "이동…";
-"Downloads.Menu.AllDownloads" = "모든 다운로드";
-"Player.Unplayable" = "이 파일은 재생할 수 없습니다";
-"Player.Unplayable.Message" = "이 형식은 기기에서 지원되지 않습니다. H.264로 재인코딩할까요?";
-"Player.Position" = "%ld / %ld • %@";
-"Player.AutoPlayNext" = "다음 동영상 자동 재생";
-"Player.TwoFingerToggle" = "두 손가락으로 재생/일시정지";
-"Player.RememberProgress" = "재생 위치 기억";
-"Player.RememberProgressPlaylists" = "재생목록에서도 재생 위치 기억";
-"Player.MoreOptions" = "추가 옵션";
-"Player.SkipButtons" = "건너뛰기 버튼";
-"Player.Skip.Tracks" = "이전 및 다음";
-"Player.Skip.Seek" = "빨리 감기 및 되감기";
-"Player.Skip.Disabled" = "사용 안 함";
-"Player.Ambient" = "앰비언트 모드";
-"Player.Ambient.Soft" = "부드러움";
-"Player.Ambient.Medium" = "중간";
-"Player.Ambient.Maximum" = "최대";
-"Player.FullscreenDirection" = "전체화면 방향";
-"Player.Direction.Default" = "기본값";
-"Player.Direction.Inverted" = "반전";
-"Player.DefaultLayout" = "기본 레이아웃";
-"Player.Layout.PlayerAndList" = "플레이어와 목록";
-"Player.Layout.Landscape" = "가로 전체화면";
-"Player.Layout.PortraitFullscreen" = "세로 전체화면";
-"Player.Layout.Adaptive" = "자동 전체화면";
-"Player.ClosesYouTube" = "YouTube 플레이어를 닫을까요?";
-"Player.ClosesYouTube.Message" = "두 플레이어를 동시에 재생하면 예기치 않은 문제가 발생할 수 있습니다. YouTube 플레이어가 닫힙니다.";
-"Downloads.Deleted" = "삭제됨";
-"Downloads.MovedToPrivate" = "비공개로 이동됨";
-"Downloads.MovedToPublic" = "다시 공개로 이동됨";
-"Downloads.Moved" = "이동됨";
-"Undo" = "실행 취소";
-"Downloads.Swipe.Channel" = "채널";
-"Downloads.Swipe.Video" = "동영상";
-
-"TranslucentBar" = "반투명 탭 바";
-"RemoveLabels" = "탭 라벨 제거";
-"RemoveIndicators" = "탭 표시기 제거";
-
-"ActiveTabs" = "활성 탭";
-"InactiveTabs" = "비활성 탭";
-"HideLibraryFooter" = "탭 바의 첫 번째 탭을 길게 눌러서도 탭 설정에 접근할 수 있습니다.";
-"Warning" = "경고";
-"AtLeastOneTab" = "탭은 최소 하나 이상 활성화되어야 합니다.";
-"TabsCountRestricted" = "활성 탭은 최대 6개까지 허용됩니다.";
-
-/* Interface options */
-"Interface" = "인터페이스";
-"LiquidGlass" = "Liquid Glass";
-"LiquidGlassDesc" = "일부 요소를 Liquid Glass 스타일에 맞게 조정합니다.";
-"OledTheme" = "OLED 테마";
-"OledThemeDesc" = "모든 어두운 색상을 순수 검정으로 변경합니다.";
-"OledKeyboard" = "OLED 키보드";
-"OledKeyboardDesc" = "어두운 키보드에 OLED 검정 테마를 적용합니다.";
-"FloatingKeyboard" = "플로팅 키보드";
-"FloatingKeyboardDesc" = "플로팅 키보드를 강제로 활성화합니다. iPad 스타일 스푸핑을 사용하는 iPhone에 유용합니다. 참고: iPad 스타일 선택 시에만 작동합니다.";
-"NoSearchHistory" = "검색 기록 숨기기";
-"NoSearchHistoryDesc" = "검색 기록과 추천 검색어를 화면에서 숨깁니다. 참고: 다른 YouTube 클라이언트에서는 검색 기록에 계속 접근할 수 있습니다.";
-"StickSortComments" = "댓글 정렬 헤더 고정";
-"StickSortCommentsDesc" = "댓글 정렬 헤더(인기순, 최신순)를 고정하여 스크롤 시 사라지지 않도록 합니다.";
-"HideSortComments" = "댓글 헤더 숨기기";
-"HideSortCommentsDesc" = "댓글 정렬 헤더(인기순, 최신순)를 숨겨 표시되지 않도록 합니다.";
-"PlaylistOldMinibar" = "이전 재생목록 미니바";
-"PlaylistOldMinibarDesc" = "새로운 플로팅 재생목록 패널을 이전 패널로 교체합니다.";
-"OldYTUI" = "이전 UI";
-"OldYTUIDesc" = "YouTube 버전을 스푸핑하여 이전 인터페이스를 표시합니다.";
-"DisableRTL" = "RTL 서식 비활성화";
-"DisableRTLDesc" = "RTL(오른쪽에서 왼쪽) 언어를 강제로 LTR(왼쪽에서 오른쪽) 형식으로 표시합니다.";
-
-"StartupAnimation" = "시작 애니메이션";
-"StartupAnimationDesc" = "YouTube 시작 로딩 애니메이션을 표시합니다.";
-"SelectCustomAnimation" = "사용자 설정 애니메이션 선택";
-"VideoTooLong" = "동영상은 10초를 초과할 수 없습니다.";
-"MediaNotFound" = "미디어를 찾을 수 없습니다.";
-
-"InterfaceStyle" = "인터페이스 스타일";
-
-"MiniplayerStyle" = "미니 플레이어 스타일";
-"MiniplayerStyleDesc" = "플로팅 모드 전환 시 앱을 재시작해야 합니다.";
-"Floating" = "플로팅";
-
-"Other" = "기타";
-"NoLinkTracking" = "링크 추적 비활성화";
-"NoLinkTrackingDesc" = "링크를 탭할 때 추적 정보가 전송되는 것을 차단합니다. Google 리디렉션 없이 링크를 직접 엽니다.";
-"NoShareChunk" = "공유 식별자 제거";
-"NoShareChunkDesc" = "공유 링크에서 \"si=식별자\" 매개변수를 제거합니다. YouTube 공유 메뉴가 개선됨에 따라 \"기본 공유 시트\" 옵션의 좋은 대안입니다.";
-"AutoCheckLinks" = "클립보드 자동 확인";
-"AutoCheckLinksDesc" = "앱을 열 때마다 클립보드에서 YouTube 관련 링크를 확인합니다.\n올바른 작동을 위해 iOS 설정 → YouTube → 다른 앱에서 붙여넣기에서 \"허용\"을 선택하세요.";
-
-"ContextMenu" = "컨텍스트 메뉴";
-"NativeShare" = "시스템 공유 시트";
-"NativeShareDesc" = "시스템 공유 시트를 사용하여 미디어를 공유합니다.";
-"RemoveCommentGuidelines" = "가이드라인 제거";
-"RemoveCommentGuidelinesDesc" = "댓글 섹션에서 고정된 가이드라인을 제거합니다.";
-"RemovePlayNext" = "\"현재 재생목록에서 다음 순서로 재생\" 제거";
-"RemovePlayNextDesc" = "메뉴에서 \"현재 재생목록에서 다음 순서로 재생\" 옵션을 제거합니다.";
-"RemovePlayLast" = "\"현재 재생목록의 마지막으로 재생\" 제거";
-"RemovePlayLastDesc" = "메뉴에서 \"현재 재생목록의 마지막으로 재생\" 옵션을 제거합니다.";
-"RemovePlayOnDifferent" = "\"다른 기기에서 재생\" 제거";
-"RemovePlayOnDifferentDesc" = "메뉴에서 \"다른 기기에서 재생\" 옵션을 제거합니다.";
-"RemoveDownloadMenu" = "\"오프라인 저장\" 제거";
-"RemoveDownloadMenuDesc" = "메뉴에서 \"오프라인 저장\" 옵션을 제거합니다.";
-"RemoveWatchLaterMenu" = "\"나중에 볼 동영상에 저장\" 제거";
-"RemoveWatchLaterMenuDesc" = "메뉴에서 \"나중에 볼 동영상에 저장\" 옵션을 제거합니다.";
-"RemoveSaveToPlaylistMenu" = "\"재생목록에 저장\" 제거";
-"RemoveSaveToPlaylistMenuDesc" = "메뉴에서 \"재생목록에 저장\" 옵션을 제거합니다.";
-"RemoveShareMenu" = "\"공유\" 제거";
-"RemoveShareMenuDesc" = "메뉴에서 \"공유\" 옵션을 제거합니다.";
-"RemoveNotInterestedMenu" = "\"관심 없음\" 제거";
-"RemoveNotInterestedMenuDesc" = "메뉴에서 \"관심 없음\" 옵션을 제거합니다.";
-"RemoveDontRecommendMenu" = "\"채널 추천 안함\" 제거";
-"RemoveDontRecommendMenuDesc" = "메뉴에서 \"채널 추천 안함\" 옵션을 제거합니다.";
-"RemoveFeedbackMenu" = "\"의견 보내기\" 제거";
-"RemoveFeedbackMenuDesc" = "메뉴에서 \"의견 보내기\" 옵션을 제거합니다.";
-"RemoveReportMenu" = "\"신고\" 제거";
-"RemoveReportMenuDesc" = "메뉴에서 \"신고\" 옵션을 제거합니다.";
-"RemoveRemixMenu" = "\"리믹스\" 제거";
-"RemoveRemixMenuDesc" = "메뉴에서 \"리믹스\" 옵션을 제거합니다.";
-"RemoveYTMMenu" = "\"YouTube Music\" 제거";
-"RemoveYTMMenuDesc" = "메뉴에서 \"YouTube Music으로 듣기\" 옵션을 제거합니다.";
-
-/* SponsorBlock settings */
-"EnableSponsorBlock" = "SponsorBlock 활성화";
-"EnableSponsorBlockDesc" = "SponsorBlock 확장 기능을 활성화합니다.";
-"SbPlayerButton" = "오버레이에 버튼 표시";
-"SbPlayerButtonDesc" = "플레이어 오버레이에 SponsorBlock 버튼을 추가합니다. SponsorBlock이 꺼져 있어도 계속 표시되므로 플레이어에서 바로 켜고 끌 수 있습니다.";
-"ShowNotifications" = "알림 표시";
-"ShowNotificationsDesc" = "자동으로 건너뛴 구간에 대한 알림을 표시합니다. 수동 건너뛰기가 필요한 카테고리의 알림은 항상 표시됩니다.";
-"SegmentsInFeedPlayer" = "피드에서 구간 표시";
-"SegmentsInFeedPlayerDesc" = "피드 플레이어의 진행 바에 색상으로 구간을 표시합니다.";
-"SegmentsInMiniPlayer" = "미니 플레이어에서 구간 표시";
-"SegmentsInMiniPlayerDesc" = "미니 플레이어의 진행 바에 색상으로 구간을 표시합니다.";
-"SegmentSkipAudio" = "오디오 알림";
-"SegmentSkipAudioDesc" = "구간을 건너뛸 때 오디오 알림을 재생합니다.";
-"SegmentSkipFeedback" = "햅틱 피드백";
-"SegmentSkipFeedbackDesc" = "구간을 건너뛸 때 햅틱 피드백을 재생합니다.";
-"DurationWithoutSegments" = "새 재생 시간 표시";
-"DurationWithoutSegmentsDesc" = "구간을 제외한 총 재생 시간을 표시합니다.";
-"MinimumSkipDuration" = "최소 건너뛰기 시간";
-"SkipAlertDuration" = "건너뛰기 알림 표시 시간";
-"UnskipAlertDuration" = "건너뛰기 해제 알림 표시 시간";
-
-"Segments" = "구간";
-"Sponsor" = "스폰서";
-"SponsorDesc" = "크리에이터와 직접 관련 없는 제품 또는 서비스를 홍보하는 부분입니다. 크리에이터는 금전적 보상 또는 무료 제품을 받습니다.";
-"SponsorColor" = "스폰서 구간 색상";
-"Intro" = "인터미션/인트로 애니메이션";
-"IntroDesc" = "동일한 크리에이터의 다른 동영상에서도 볼 수 있는 애니메이션, 정지 화면 또는 클립이 포함된 구간으로 주로 동영상 시작 부분에 있습니다.";
-"IntroColor" = "인트로 구간 색상";
-"Endcards" = "최종 화면/크레딧";
-"EndcardsDesc" = "동영상 끝 부분에 크레딧 및/또는 최종 화면이 표시되는 구간입니다.";
-"EndcardsColor" = "최종 화면 구간 색상";
-"Interaction" = "상호작용 유도";
-"InteractionDesc" = "좋아요, 구독 또는 유료·무료 플랫폼에서의 상호작용(예: 동영상 클릭)을 명시적으로 유도하는 구간입니다.";
-"InteractionColor" = "상호작용 구간 색상";
-"SelfPromo" = "무보수/자체 홍보";
-"SelfPromoDesc" = "자체 홍보: 크리에이터 자신과 직접 관련된 제품 또는 서비스를 홍보하는 구간입니다.\n무보수: 해당 홍보에 대해 크리에이터는 어떠한 보상도 받지 않습니다.";
-"SelfPromoColor" = "자체 홍보 구간 색상";
-"MusicOfftopic" = "음악: 비음악 구간";
-"MusicOfftopicDesc" = "음악이 주 콘텐츠인 동영상에만 사용합니다.";
-"MusicOfftopicColor" = "비음악 구간 색상";
-"Preview" = "미리보기";
-"PreviewDesc" = "이 동영상 또는 시리즈의 다른 동영상에서 앞으로 나올 내용을 미리 보여주는 클립 모음으로, 모든 정보가 이후 동영상에서 다시 반복됩니다.";
-"PreviewColor" = "미리보기 구간 색상";
-"Highlight" = "하이라이트";
-"HighlightDesc" = "동영상의 핵심 또는 하이라이트로 바로 이동하는 데 사용합니다.";
-"HighlightColor" = "하이라이트 구간 색상";
-"Jokes" = "잡담/개그";
-"JokesDesc" = "잡담/개그는 동영상의 주요 내용을 이해하는 데 필요하지 않으며 단순히 분위기를 위해 추가된 장면입니다.";
-"JokesColor" = "잡담 구간 색상";
-
-"Sb.Disable" = "비활성화";
-"Sb.Skip" = "자동 건너뛰기";
-"Sb.SkipTo" = "구간으로 이동";
-"Sb.Ask" = "매번 묻기";
-"Sb.Display" = "플레이어에 표시";
-
-"PublicUserID" = "공개 사용자 ID";
-"PrivateUserID" = "비공개 사용자 ID";
-"TapToReveal" = "탭하여 표시";
-"Save" = "저장";
-"Error.SbPublicID" = "공개 사용자 ID는 정확히 64자여야 합니다.";
-"Error.SbPrivateID" = "비공개(로컬) 사용자 ID는 최소 32자 이상이어야 합니다.";
-
-"sb_sponsor" = "스폰서 구간";
-"sb_intro" = "인트로 구간";
-"sb_outro" = "최종 화면 구간";
-"sb_interaction" = "상호작용 구간";
-"sb_selfpromo" = "자체 홍보 구간";
-"sb_music_offtopic" = "비음악 구간";
-"sb_preview" = "미리보기 구간";
-"sb_poi_highlight" = "하이라이트";
-"sb_filler" = "잡담 구간";
-
-"SegmentDetected" = "%@ 감지됨.\n%@";
-"SegmentSkipped" = "%@ 건너뜀";
-"SkippedToSegment" = "%@(으)로 이동했습니다";
-"SkipSegment" = "이 구간을 건너뛰시겠습니까?";
-"SkipToSegment" = "하이라이트로 이동하시겠습니까?";
-"Unskip" = "건너뛰기 해제";
-
-/* Discord RPC */
-"DiscordRPC" = "Discord RPC 연동";
-"EnableDiscordRPC" = "Discord RPC 활성화";
-"EnableDiscordRPCDesc" = "Discord 상태에 현재 시청 중인 콘텐츠를 표시합니다.";
-"RPC.OverlayButton" = "플레이어 오버레이에 버튼 표시";
-"RPC.OverlayButtonDesc" = "동영상 플레이어 오버레이에 Discord RPC 토글 버튼을 추가합니다.";
-"RPC.DisableServerAlerts" = "서버 알림 비활성화";
-"RPC.DisableServerAlertsDesc" = "데스크톱 서버에 연결할 수 없을 때 표시되는 알림을 끕니다.";
-"RPC.Address" = "서버 주소";
-"RPC.AddressDesc" = "데스크톱의 YouTube Plus RPC 앱에 표시된 주소를 입력하세요.";
-
-"RPC.Information" = "서버 구성";
-"RPC.HowTo" = "설정 방법 (튜토리얼)";
-
-"RPC.MissingServerAddress" = "Discord RPC 설정에서 서버 주소를 입력해 주세요.";
-"RPC.LocalPermissionRequired" = "로컬 네트워크 접근 권한이 필요합니다. 설정 → YouTube에서 허용해 주세요.";
-"RPC.DesktopServerRequired" = "데스크톱 서버에 연결할 수 없습니다. YouTube Plus RPC가 컴퓨터에서 실행 중인지, 두 기기가 같은 Wi-Fi 네트워크에 연결되어 있는지 확인하세요.";
-"RPC.OpenSettings" = "설정 열기";
-
-/* Parental control */
-"Parental.Title" = "자녀 보호";
-"Parental.Footer" = "YouTube 및 YouTube Plus 설정, 계정 전환, 탭 바 메뉴를 사용하려면 암호가 필요합니다. 앱이 삭제되거나 교체되는 것을 막으려면 iOS 스크린 타임을 사용하세요.";
-"Parental.TurnOn" = "자녀 보호 켜기";
-"Parental.TurnOff" = "자녀 보호 끄기";
-"Parental.ChangePin" = "암호 변경";
-"Parental.TurnedOff" = "자녀 보호가 꺼졌습니다";
-"Parental.SaveFailed" = "키체인에 암호를 저장하지 못했습니다";
-"Parental.SetPin" = "암호 설정";
-"Parental.SetPinDesc" = "4자리 또는 6자리 암호를 두 번 입력하세요.";
-"Parental.NewPin" = "암호";
-"Parental.RepeatPin" = "암호 확인";
-"Parental.RecoveryCode" = "복구 코드";
-"Parental.RecoveryCodeDesc" = "이 코드를 안전한 곳에 보관하세요. 암호를 잊어버렸을 때 자녀 보호를 끌 수 있는 유일한 방법이며, 다시 표시되지 않습니다.";
-"Parental.EnterRecoveryDesc" = "자녀 보호를 끄려면 복구 코드를 입력하세요.";
-"Parental.EnterPin" = "암호 입력";
-"Parental.WrongPin" = "암호가 올바르지 않습니다";
-"Parental.LockedOut" = "시도 횟수가 너무 많습니다. %@ 후에 다시 시도하세요";
-"Parental.Forgot" = "잊으셨나요?";
-"Parental.UnlockedFor" = "접근 허용됨 · %@";
-"Parental.LockNow" = "지금 잠그기";
-"Parental.LockNowDesc" = "설정 접근을 지금 닫으시겠습니까? 다시 암호가 필요합니다.";
-"Parental.RestrictedMode" = "제한 모드";
-"Parental.RestrictedModeDesc" = "YouTube의 자체 제한 모드를 켭니다.";
-"Parental.Links" = "외부 링크 차단";
-"Parental.LinksDesc" = "설명과 댓글의 링크는 암호 없이는 브라우저나 다른 앱에서 열리지 않습니다.";
-"Parental.Links.Blocked" = "링크가 차단됨";
-"Parental.Links.Open" = "암호로 열기";
-"Parental.History" = "시청 기록";
-"Parental.HistoryDesc" = "자녀 보호가 켜져 있는 동안 10초 넘게 시청한 동영상과 Shorts입니다.";
-"Parental.History.Empty" = "시청 기록이 비어 있습니다";
-"Parental.History.Clear" = "시청 기록 지우기";
-"Parental.History.ClearDesc" = "모든 항목이 삭제됩니다. 이 작업은 되돌릴 수 없습니다.";
-"Parental.TimeLimits" = "시간 제한";
-"Parental.Limit" = "일일 사용 한도";
-"Parental.LimitDesc" = "하루에 YouTube를 사용할 수 있는 시간입니다. 앱이 화면에 열려 있는 시간만 집계되며, 자정에 초기화됩니다.";
-"Parental.Limit.Off" = "제한 없음";
-"Parental.Limit.Today" = "오늘";
-"Parental.Limit.UsedOf" = "%@ / %@";
-"Parental.Limit.Warning" = "5분 남았습니다";
-"Parental.Limit.Reached" = "오늘 사용 시간이 종료되었습니다";
-"Parental.Limit.ReachedDesc" = "일일 사용 한도는 %@입니다.";
-"Parental.Limit.Extend" = "시간 추가";
-"Parental.Limit.NoLimitToday" = "오늘 남은 시간 동안 제한 없음";
-"Parental.Limit.NoLimitShort" = "제한 없음";
-"Parental.Limit.Restore" = "제한 복원";
-"Parental.Limit.RestoreDesc" = "오늘 추가한 시간과 해제한 제한이 취소됩니다.";
-"Parental.Limit.RestoreAction" = "복원";
-"Parental.Hours" = "허용 시간대";
-"Parental.HoursDesc" = "이 시간대 외에는 YouTube가 차단됩니다.";
-"Parental.HoursFrom" = "시작";
-"Parental.HoursTo" = "종료";
-"Parental.Hours.Blocked" = "지금은 사용할 수 없습니다";
-"Parental.Hours.BlockedDesc" = "YouTube는 %@부터 %@까지 사용할 수 있습니다.";
-"Parental.Hours.GrantUntil" = "%@까지 허용됨";
-"Parental.Channels" = "채널";
-"Parental.Channels.Mode" = "채널 필터";
-"Parental.Channels.ModeDesc" = "차단 목록은 선택한 채널의 시청을 막고, 허용 목록은 선택한 채널만 시청할 수 있게 합니다. 동영상 또는 채널 페이지를 열 때 제한이 적용됩니다. 피드에서 동영상이 재생되지 않게 하려면 YouTube 설정 → 재생 → 피드에서 재생에서 끄세요.";
-"Parental.Channels.Off" = "끄기";
-"Parental.Channels.Blocklist" = "차단 목록";
-"Parental.Channels.Allowlist" = "허용 목록";
-"Parental.Channels.Blocked" = "차단된 채널";
-"Parental.Channels.Allowed" = "허용된 채널";
-"Parental.Channels.Add" = "채널 추가";
-"Parental.Channels.AddDesc" = "채널 링크 또는 @핸들을 붙여넣으세요.";
-"Parental.Channels.Added" = "%@ 채널이 목록에 추가되었습니다";
-"Parental.Channels.NotFound" = "채널을 찾을 수 없습니다";
-"Parental.Channels.Empty" = "목록이 비어 있습니다. 시청 기록에서도 채널을 추가할 수 있습니다.";
-"Parental.Channels.Block" = "채널 차단";
-"Parental.Channels.Allow" = "채널 허용";
-"Parental.Channels.Unavailable" = "이 채널은 사용할 수 없습니다";
-
-/* Sleep Timer */
-"SleepTimer.Message" = "어떤 동작을 원하시나요?";
-"SleepTimer.StopMessage" = "취침 타이머가 종료되었습니다. 이미 주무시고 계시기를 바랍니다. 아직 주무시지 않는다면 타이머에 시간을 더 추가할 수 있습니다.\n\n좋은 꿈 꾸세요";
-
-"SleepTimer.TurnOff" = "끄기";
-"SleepTimer.SelectNewTime" = "새 시간 선택";
-"SleepTimer.AddTime" = "시간 추가";
-"SleepTimer.Dismiss" = "닫기";
-
-"SleepTimer.EndOfVideo" = "동영상 끝";
-"SleepTimer.EndAt" = "종료 시간...";
-"SleepTimer.SelectTime" = "시간 선택";
-"SleepTimer.SelectChapter" = "챕터 선택";
-"SleepTimer.ChapterPassed" = "이미 재생됨";
-"SleepTimer.Start" = "시작";
-
-/* Developer section */
-"Developer" = "개발자";
-"FollowMe" = "X에서 팔로우하기";
-"SupportDevelopment" = "개발 지원";
-"DonateDesc" = "여러분의 지원이 큰 힘이 됩니다.";
-"SupportDevelopmentDesc" = "YTPlus가 마음에 드신다면 아래 방법 중 편한 방법으로 개발을 지원해 주세요.\n감사합니다❤";
-"VisitGithub" = "GitHub 저장소";
-"VisitGithubDesc" = "저장소에 별을 주거나 기능 요청 및 문제를 신고하세요.";
-"VisitTelegram" = "Telegram 채널";
-"VisitTelegramDesc" = "최신 앱 업데이트 소식을 받아보세요.";
-
-/* Credits section */
-"Credits" = "크레딧";
-
-"Contributors" = "기여자";
-"DevContribution" = "개발 기여";
-"SpecialThanks" = "특별 감사";
-"SpecialThanks.Test" = "트윅 테스트에 귀중한 기여를 해주신 분";
-
-"Localizations" = "현지화 작성자";
-"ChineseSimplified" = "중국어(간체) 현지화";
-"ChineseTraditional" = "중국어(번체) 현지화";
-"French" = "프랑스어 현지화";
-"Spanish" = "스페인어 현지화";
-"Japanese" = "일본어 현지화";
-"Vietnamese" = "베트남어 현지화";
-"Arabic" = "아랍어 현지화";
-"Turkish" = "튀르키예어 현지화";
-"Italian" = "이탈리아어 현지화";
-"Korean" = "한국어 현지화";
-"Polish" = "폴란드어 현지화";
-
-"OpenSourceLibs" = "오픈 소스 라이브러리";
-
-"Preferences" = "%@ 환경설정";
-"ManagePreferences" = "환경설정 관리";
-"ImportPreferences" = "환경설정 가져오기";
-"PreImportMessage" = "이 작업은 현재 환경설정을 선택한 파일의 설정으로 교체합니다.\n\n계속하시겠습니까?";
-"ExportPreferences" = "환경설정 내보내기";
-"ResetSettings" = "기본 설정으로 초기화";
-"ResetMessage" = "이 작업은 YTPlus 설정을 초기화하고 YouTube를 종료합니다.\n\n계속하시겠습니까?";
-
-"UpdatePreferences" = "업데이트";
-"NotifyUpdates" = "업데이트 알림";
-"NotifyUpdatesDesc" = "트윅의 새 버전이 있을 때 알림을 표시합니다.";
-
-"ManageCache" = "캐시 관리";
-"ClearCacheAtStart" = "시작 시 캐시 지우기";
-"ClearCacheAtStartDesc" = "앱 시작 시 캐시를 자동으로 지웁니다.";
-"ClearCache" = "캐시 지우기";
-
-"NoDonationReminder" = "후원 알림 비활성화";
-"NoDonationReminderDesc" = "가끔 표시되는 후원 알림을 끕니다.";
-
-"ShortsOnlyWarning" = "이 모드를 활성화하시겠습니까?\n\n이 모드에서는 Shorts 동영상만 시청할 수 있으며 다른 기능을 사용할 수 없습니다.\n\n(팁: Shorts 화면을 두 손가락으로 길게 누르면 Shorts 전용 모드를 해제할 수 있습니다.)";
-"ShortsModeTurnedOff" = "Shorts 전용 모드가 해제되었습니다.";
-
-"AddLibraryTab" = "\"내 페이지\" 탭 복원";
-"RemoveLibraryTab" = "\"내 페이지\" 탭 제거";
-"LibraryAdded" = "\"내 페이지\" 탭이 복원되었습니다.";
-"LibraryRemoved" = "\"내 페이지\" 탭이 제거되었습니다.";
-
-"Yes" = "예";
-"No" = "아니요";
-
-"Select" = "선택";
-"Default" = "기본값";
-"Best" = "높은 화질";
-"Show" = "표시";
-"Disable" = "비활성화";
-"Disabled" = "비활성화";
-"PlaybackSpeed" = "재생 속도";
-"SpeedPreserved" = "%@ 속도로 고정됨";
-"ResetSpeed" = "초기화";
-
-"Toast.Brightness" = "밝기";
-"Toast.PlaybackSpeed" = "재생 속도";
-"Toast.Volume" = "볼륨";
-
-"SelectAction" = "동작 선택";
-"DownloadVideo" = "동영상 다운로드";
-"DownloadAudio" = "오디오 다운로드";
-"SaveImage" = "이미지 저장";
-"CopyInformation" = "정보 복사";
-"CopyChannelName" = "채널명 복사";
-"CopyTitle" = "제목 복사";
-"CopyDescription" = "설명 복사";
-"CopyTimestampedLink" = "타임스탬프 링크 복사";
-"CopyTranscript" = "스크립트 복사";
-"PlayInExternalPlayer" = "외부 플레이어로 재생";
-"DownloadPlaylist" = "재생목록 다운로드";
-"SelectedMedia" = "선택한 미디어";
-"SelectAll" = "전체 선택";
-"DeselectAll" = "전체 선택 해제";
-"AddPlaylistAsTab" = "탭으로 추가";
-"Add" = "추가";
-"EditTab" = "탭 편집";
-"RemoveTab" = "탭 제거";
-"TabName" = "탭 이름";
-"TabIcon" = "탭 아이콘";
-"Delete" = "삭제";
-"PlayInSystemPlayer" = "시스템 플레이어로 재생";
-"PlayInInfuse" = "Infuse로 재생";
-"PlayInVLC" = "VLC로 재생";
-"PlayerNotFound" = "플레이어를 찾을 수 없습니다.";
-"OpenAsRegularVideo" = "일반 동영상으로 재생";
-"TranslatePost" = "게시물 번역";
-"CopyPostText" = "게시물 텍스트 복사";
-"SaveCurrentImage" = "현재 이미지 저장";
-"ShowCurrentImage" = "현재 이미지 보기";
-"CopyCurrentImage" = "현재 이미지 복사";
-"SavePostAsImage" = "게시물을 이미지로 저장";
-"CopyPostAsImage" = "게시물을 이미지로 복사";
-"TranslateComment" = "댓글 번역";
-"CopyCommentText" = "댓글 텍스트 복사";
-"SaveCommentAsImage" = "댓글을 이미지로 저장";
-"CopyCommentAsImage" = "댓글을 이미지로 복사";
-"SaveProfilePicture" = "프로필 사진 저장";
-"ShowProfilePicture" = "프로필 사진 보기";
-"CopyProfilePicture" = "프로필 사진 복사";
-"DownloadThumbnail" = "썸네일 저장";
-"ShowThumbnail" = "썸네일 보기";
-"CopyThumbnail" = "썸네일 복사";
-"Cancel" = "취소";
-"Cancelled" = "취소됨";
-"Copied" = "클립보드에 복사됨";
-"Saved" = "사진에 저장됨";
-"Done" = "완료";
-"NothingToShowInMenu" = "이 컨텍스트 메뉴에 표시할 항목이 없습니다.";
-"Error" = "오류";
-"Error.Clipboard" = "오류. 자세한 정보는 클립보드를 확인하세요.";
-"Error.PathIssue" = "오류. 최종 경로 생성 중 문제가 발생했습니다. 미디어 제목에 문제가 있나요?";
-"Download.Failed" = "다운로드 실패. 오류 코드: %@";
-"Error.TryLater" = "미디어가 라이브 중이거나 Google 서버에서 처리 중입니다.\n\n나중에 다시 시도해 주세요.";
-"Error.NoSpace" = "기기 저장 공간이 부족합니다.\n\n최소 %@의 추가 여유 공간이 필요합니다. 현재 여유 공간: %@";
-"Error.Multidownloading" = "동시 다운로드는 아직 지원되지 않습니다.";
-"Error.FailedToImport" = "환경설정을 가져오지 못했습니다.";
-"DownloadingVideo" = "동영상 다운로드 중";
-"DownloadingAudio" = "오디오 다운로드 중";
-"ParsingCaptions" = "자막 분석 중";
-"ParsingTranscript" = "스크립트 분석 중";
-"Converting" = "변환 중";
-"RetryLogin" = "우회 방법이 활성화되었습니다.\n\n다시 시도해 주세요.";
-"LoginInfo" = "Google 계정 로그인 후 앱을 재시작해야 합니다.";
-
-"OpenLink" = "링크 열기";
-"LinkDetected" = "YouTube 관련 링크가 감지되었습니다. YouTube에서 여시겠습니까?";
-
-"Translation" = "번역";
-"Language" = "언어";
-"Translate" = "번역";
-"Translating" = "번역 중...";
-
-"SbWhitelist" = "화이트리스트";
-"SbAddToWhitelist" = "화이트리스트에 추가";
-"Sb.Whitelisted" = "화이트리스트에 추가됨";
-"SbRemoveFromWhitelist" = "화이트리스트에서 제거";
-"Sb.Whitelist" = "화이트리스트 채널";
-"Sb.Channels" = "채널";
-"Sb.ChannelsHere" = "화이트리스트 채널이 여기 표시됩니다.";
-"SortType" = "정렬 기준";
-"Sb.Newest" = "최신순";
-"Sb.Oldest" = "오래된순";
-"Sb.Alphabetical" = "알파벳순 (A-Z)";
-"Sb.AlphabeticalRev" = "역순 (Z-A)";
-
-"Welcome.Subtitle" = "익숙한 YouTube를 더 아늑하게";
-"Welcome.Download" = "다운로드";
-"Welcome.DownloadDesc" = "동영상, Shorts, 음악, 재생목록 전체까지 원하는 화질로 다운로드하세요. 저장한 항목은 모두 전용 탭에서 관리됩니다.";
-"Welcome.Player" = "전용 플레이어";
-"Welcome.PlayerDesc" = "제스처와 유연한 컨트롤을 갖춘 모든 기능의 플레이어로, 온라인과 오프라인 시청 모두 지원합니다.";
-"Welcome.SponsorBlock" = "SponsorBlock";
-"Welcome.SponsorBlockDesc" = "구간을 건너뛰고, 직접 구간을 제출하고, 기존 구간에 투표할 수 있습니다.";
-"Welcome.Clean" = "깔끔한 인터페이스";
-"Welcome.CleanDesc" = "피드, 플레이어, Shorts에서 광고와 불필요한 요소를 제거하세요.";
-"Welcome.Settings" = "유연한 설정";
-"Welcome.SettingsDesc" = "탭 바, 버튼 순서, OLED 테마, Liquid Glass 등 — 모두 설정의 YouTube Plus 섹션에 있습니다.";
-"Continue" = "계속";
-
-"Conflicts.Detected" = "호환되지 않는 트윅이 감지됨";
-"Conflicts.DetectedDesc" = "앱이 안정적으로 보일 수 있지만, YouTube Plus 개발자는 유사한 기능을 가진 트윅을 동일한 앱에 함께 사용하는 것을 권장하지 않으며 안전한 사용을 보장할 수 없습니다.\n\n계속 사용함으로써 모든 책임은 사용자에게 있으며, 성능 관련 불만은 무시될 수 있음에 동의하는 것으로 간주됩니다.";
-"Conflicts.SkipThisVersion" = "이 버전에서 표시 안 함";
-"Conflicts.AcceptRisks" = "모든 위험 수락";
-"Conflicts.CloseYT" = "YouTube 닫기";
-
-"DonationReminder" = "여러분의 지원이 YouTube Plus를 더욱 발전시키는 데 큰 힘이 됩니다.\n\nYouTube Plus 설정에서 후원하거나 이 알림을 비활성화할 수 있습니다. 감사합니다💜";
-
-"Quality" = "화질";
-"PreferredQuality" = "기본 화질";
-"PlaylistQualityAVC" = "최고 avc1 • 최대 1080p";
-"PlaylistQualityAV1" = "최고 av1/vp9 • 최대 4K";
-"PlaylistQualityAudio" = "오디오만 • 원본";
-"PlaylistQualityMP3" = "오디오만 • MP3";
-"PlaylistDownloadFooter" = "미디어 변환과 미디어 및 메타데이터 편집은 다운로드 탭에서 나중에 할 수 있습니다.";
-"AudioTrack" = "오디오 트랙";
-"Captions" = "자막";
-"AfterDownload" = "저장 위치...";
-"AudioOnly" = "오디오만";
-"StableVolume" = "볼륨 안정화";
-"RequiresReencoding" = "재인코딩 필요";
-"NoCaptions" = "자막 추가 안 함";
-"Download" = "다운로드";
-"SaveCaptions" = "자막 저장";
-"Format" = "형식";
-"Preset" = "인코딩 프리셋";
-"PresetUltraFast" = "초고속";
-"PresetVeryFast" = "매우 빠름";
-"PresetMedium" = "보통";
-"FetchingData" = "동영상 데이터를 가져오는 중...";
-"PresetSkip" = "변환 건너뛰기";
-"PresetSkipDesc" = "가장 빠름 • 사진 앱에 저장 불가";
-"PresetUltraFastDesc" = "빠름 • 큰 용량";
-"PresetVeryFastDesc" = "균형";
-"PresetMediumDesc" = "느림 • 작은 용량";
-"AlreadyDownloading" = "이 동영상은 이미 다운로드 중입니다.";
-"RemoveSegments" = "구간 제거";
-"NoSegments" = "없음";
-"RemovingSegments" = "구간 제거 중…";
-"AutoDubbed" = "자동 더빙됨";
-"SkipToHighlight" = "하이라이트로 건너뛰기";
-"EditMetadata" = "메타데이터 편집";
-"MetadataCover" = "커버";
-"MetadataRemoveCover" = "커버 제거";
-"MetadataTitle" = "제목";
-"MetadataArtist" = "아티스트";
-"MetadataAlbum" = "앨범";
-"MetadataYear" = "연도";
-"ChangeCover" = "커버 변경";
-"SbWhitelistChannel" = "이 채널 화이트리스트에 추가";
-"CurrentImage" = "이미지";
-"PostAsImage" = "게시물을 이미지로";
-"CommentAsImage" = "댓글을 이미지로";
-"Translate.TooManyRequests" = "구글에서 번역기 요청을 제한하고 있습니다. 잠시 후 다시 시도해 주세요.";
-"Translate.Failed" = "번역기를 지금 사용할 수 없습니다. 나중에 다시 시도해 주세요.";
-"AvailableSegments" = "사용 가능한 구간";
-"Sb.SubmitInvalid" = "먼저 카테고리와 양쪽 경계를 모두 입력하세요.";
-"Sb.SubmitRejected" = "자동 검토에서 이 제출을 거부했습니다.";
-"Sb.SubmitDuplicate" = "이 구간은 이미 제출되었습니다";
-"Sb.SubmitTooOften" = "제출 횟수가 너무 많습니다. 나중에 다시 시도해 주세요.";
-"SubmitSegments" = "구간 제출";
-"Sb.ExistingSegments" = "기존 구간";
-"Sb.NewSegment" = "새 구간";
-"Sb.Category" = "카테고리";
-"Sb.NotChosen" = "선택 안 됨";
-"Sb.SegmentStart" = "구간 시작";
-"Sb.SegmentEnd" = "구간 종료";
-"Sb.MarkHere" = "탭하여 현재 시간 표시";
-"Sb.HighlightNoEnd" = "하이라이트에는 필요 없음";
-"Sb.AddSegment" = "구간 추가";
-"Sb.Submit" = "제출";
-"Sb.Submitting" = "제출 중…";
-"Sb.Submitted" = "구간이 제출되었습니다";
-"Sb.ConfirmTitle" = "이 구간을 제출할까요?";
-"Sb.Upvote" = "좋아요";
-"Sb.Downvote" = "싫어요";
-"Sb.UndoVote" = "투표 취소";
-"Sb.ChangeCategory" = "카테고리 변경";
-"Sb.VoteSent" = "투표 완료";
-"Sb.LeaveLandscape" = "구간을 제출하려면 가로 모드를 해제하세요.";
-"Sb.RemoveSegment" = "구간 제거";
-
-/* Update alert */
-"Update.Message" = "새 버전을 사용할 수 있습니다.";
-"Update.Repo" = "웹 저장소";
-"Update.Skip" = "이 버전 건너뛰기";
-"Update.Dismiss" = "닫기";
-
-/* Live playback */
-"Player.Live" = "라이브";
-"Auto" = "자동";
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>24hrFormat</key>
+	<string>24시간 형식</string>
+	<key>24hrFormatDesc</key>
+	<string>종료 시간을 24시간 형식으로 표시합니다.</string>
+	<key>Access.AccountRequired</key>
+	<string>계정 필요</string>
+	<key>Access.Active</key>
+	<string>활성</string>
+	<key>Access.AppNotFound</key>
+	<string>앱이 등록되지 않음</string>
+	<key>Access.DeviceLimit</key>
+	<string>기기 등록 한도 도달</string>
+	<key>Access.DeviceNotRegistered</key>
+	<string>기기가 연결되어 있지 않음</string>
+	<key>Access.InsufficientPlan</key>
+	<string>구독 등급이 부족함</string>
+	<key>Access.LogIn</key>
+	<string>로그인</string>
+	<key>Access.NotFound</key>
+	<string>계정을 찾을 수 없음</string>
+	<key>Access.RequestError</key>
+	<string>요청 오류</string>
+	<key>Access.SignInAgain</key>
+	<string>다시 로그인</string>
+	<key>Access.Status</key>
+	<string>구독 상태</string>
+	<key>AccessDenied</key>
+	<string>접근 거부됨</string>
+	<key>Account</key>
+	<string>계정</string>
+	<key>ActivationAreaWidth</key>
+	<string>제스처 활성화 너비</string>
+	<key>ActivationAreaWidthDesc</key>
+	<string>화면 좌우의 제스처 인식 영역(픽셀)을 설정합니다.
+
+최대값은 화면 너비의 1/3입니다.
+
+플레이어를 최소화하거나 확장할 때 제스처가 실수로 활성화되는 것을 방지하려면 이 값을 조정하세요.</string>
+	<key>ActiveTabs</key>
+	<string>활성 탭</string>
+	<key>Add</key>
+	<string>추가</string>
+	<key>AddLanguage</key>
+	<string>언어 추가</string>
+	<key>AddLibraryTab</key>
+	<string>"내 페이지" 탭 복원</string>
+	<key>AddPlaylistAsTab</key>
+	<string>탭으로 추가</string>
+	<key>AdjustWithFinger</key>
+	<string>제스처로 속도 조절</string>
+	<key>AdjustWithFingerDesc</key>
+	<string>플레이어를 길게 누른 상태에서 손가락을 위아래로 움직여 재생 속도를 조절합니다.</string>
+	<key>AfterDownload</key>
+	<string>저장 위치...</string>
+	<key>AlreadyDownloading</key>
+	<string>이 동영상은 이미 다운로드 중입니다.</string>
+	<key>Arabic</key>
+	<string>아랍어 현지화</string>
+	<key>Ask</key>
+	<string>매번 묻기</string>
+	<key>AtLeastOneTab</key>
+	<string>탭은 최소 하나 이상 활성화되어야 합니다.</string>
+	<key>AudioDRC</key>
+	<string>안정적인 볼륨 우선</string>
+	<key>AudioDRCDesc</key>
+	<string>사용 가능한 경우 다운로드 관리자가 안정적인 볼륨(다이나믹 레인지 압축)의 오디오를 우선적으로 선택합니다.</string>
+	<key>AudioOnly</key>
+	<string>오디오만</string>
+	<key>AudioTrack</key>
+	<string>오디오 트랙</string>
+	<key>Audios</key>
+	<string>오디오</string>
+	<key>Auto</key>
+	<string>자동</string>
+	<key>AutoCheckLinks</key>
+	<string>클립보드 자동 확인</string>
+	<key>AutoCheckLinksDesc</key>
+	<string>앱을 열 때마다 클립보드에서 YouTube 관련 링크를 확인합니다.
+올바른 작동을 위해 iOS 설정 → YouTube → 다른 앱에서 붙여넣기에서 "허용"을 선택하세요.</string>
+	<key>AutoDubbed</key>
+	<string>자동 더빙됨</string>
+	<key>AutoFullscreen</key>
+	<string>전체화면으로 재생</string>
+	<key>AutoFullscreenDesc</key>
+	<string>동영상을 자동으로 전체화면 모드로 재생합니다.</string>
+	<key>AutoGenCaps</key>
+	<string>자동생성 자막</string>
+	<key>AutoGenCapsDesc</key>
+	<string>선택한 자막을 찾을 수 없는 경우 YouTube Plus가 원본 자막의 번역 또는 자동생성 자막의 번역을 선택하려 시도합니다.</string>
+	<key>AutoSkipShorts</key>
+	<string>Shorts 자동 건너뛰기</string>
+	<key>AvailableSegments</key>
+	<string>사용 가능한 구간</string>
+	<key>BackgroundPlayback</key>
+	<string>백그라운드 재생</string>
+	<key>BackgroundPlaybackDesc</key>
+	<string>백그라운드 재생을 활성화합니다.</string>
+	<key>Best</key>
+	<string>높은 화질</string>
+	<key>Both</key>
+	<string>둘 다</string>
+	<key>BothSides</key>
+	<string>양쪽</string>
+	<key>Cancel</key>
+	<string>취소</string>
+	<key>Cancelled</key>
+	<string>취소됨</string>
+	<key>Captions</key>
+	<string>자막</string>
+	<key>CaptionsAndThumbnails</key>
+	<string>자막 및 썸네일</string>
+	<key>CaptionsIfNoAudio</key>
+	<string>선호하는 오디오가 없는 경우 자막</string>
+	<key>CaptionsIfNoAudioDesc</key>
+	<string>동영상에 사용자의 언어로 된 오디오 트랙이 없는 경우, 선택한 언어의 자막이 켜집니다.</string>
+	<key>ChangeCover</key>
+	<string>커버 변경</string>
+	<key>ChineseSimplified</key>
+	<string>중국어(간체) 현지화</string>
+	<key>ChineseTraditional</key>
+	<string>중국어(번체) 현지화</string>
+	<key>ClassicQuality</key>
+	<string>클래식 화질 선택</string>
+	<key>ClassicQualityDesc</key>
+	<string>이전 동영상 화질 선택 메뉴를 복원합니다.</string>
+	<key>ClearCache</key>
+	<string>캐시 지우기</string>
+	<key>ClearCacheAtStart</key>
+	<string>시작 시 캐시 지우기</string>
+	<key>ClearCacheAtStartDesc</key>
+	<string>앱 시작 시 캐시를 자동으로 지웁니다.</string>
+	<key>Close</key>
+	<string>닫기</string>
+	<key>CommentAsImage</key>
+	<string>댓글을 이미지로</string>
+	<key>CommentManager</key>
+	<string>댓글 정보 저장</string>
+	<key>CommentManagerDesc</key>
+	<string>길게 탭하여 댓글 텍스트를 복사하거나 이미지로 저장할 수 있습니다.</string>
+	<key>CompactToast</key>
+	<string>간결한 토스트</string>
+	<key>CompactToastDesc</key>
+	<string>플레이어 제스처에 간결한 스타일의 토스트를 표시합니다.</string>
+	<key>Conflicts.AcceptRisks</key>
+	<string>모든 위험 수락</string>
+	<key>Conflicts.CloseYT</key>
+	<string>YouTube 닫기</string>
+	<key>Conflicts.Detected</key>
+	<string>호환되지 않는 트윅이 감지됨</string>
+	<key>Conflicts.DetectedDesc</key>
+	<string>앱이 안정적으로 보일 수 있지만, YouTube Plus 개발자는 유사한 기능을 가진 트윅을 동일한 앱에 함께 사용하는 것을 권장하지 않으며 안전한 사용을 보장할 수 없습니다.
+
+계속 사용함으로써 모든 책임은 사용자에게 있으며, 성능 관련 불만은 무시될 수 있음에 동의하는 것으로 간주됩니다.</string>
+	<key>Conflicts.SkipThisVersion</key>
+	<string>이 버전에서 표시 안 함</string>
+	<key>ContextMenu</key>
+	<string>컨텍스트 메뉴</string>
+	<key>Continue</key>
+	<string>계속</string>
+	<key>Contributors</key>
+	<string>기여자</string>
+	<key>Converting</key>
+	<string>변환 중</string>
+	<key>Copied</key>
+	<string>클립보드에 복사됨</string>
+	<key>Copy</key>
+	<string>복사</string>
+	<key>CopyChannelName</key>
+	<string>채널명 복사</string>
+	<key>CopyCommentAsImage</key>
+	<string>댓글을 이미지로 복사</string>
+	<key>CopyCommentText</key>
+	<string>댓글 텍스트 복사</string>
+	<key>CopyCurrentImage</key>
+	<string>현재 이미지 복사</string>
+	<key>CopyDescription</key>
+	<string>설명 복사</string>
+	<key>CopyInformation</key>
+	<string>정보 복사</string>
+	<key>CopyPostAsImage</key>
+	<string>게시물을 이미지로 복사</string>
+	<key>CopyPostText</key>
+	<string>게시물 텍스트 복사</string>
+	<key>CopyProfilePicture</key>
+	<string>프로필 사진 복사</string>
+	<key>CopyThumbnail</key>
+	<string>썸네일 복사</string>
+	<key>CopyTimestampedLink</key>
+	<string>타임스탬프 링크 복사</string>
+	<key>CopyTitle</key>
+	<string>제목 복사</string>
+	<key>CopyTranscript</key>
+	<string>스크립트 복사</string>
+	<key>CopyWithTimestamp</key>
+	<string>타임스탬프 링크 복사</string>
+	<key>CopyWithTimestampDesc</key>
+	<string>일시정지 버튼을 눌러 타임스탬프가 포함된 링크를 클립보드에 복사합니다.</string>
+	<key>Credits</key>
+	<string>크레딧</string>
+	<key>CurrentImage</key>
+	<string>이미지</string>
+	<key>Custom</key>
+	<string>직접 선택</string>
+	<key>CustomAudioTrack</key>
+	<string>선택한 오디오 트랙</string>
+	<key>CustomAudioTrackDesc</key>
+	<string>재생 시 사용할 기본 오디오 트랙 언어를 지정합니다. (지원되는 경우)</string>
+	<key>CustomCaptions</key>
+	<string>선택한 자막</string>
+	<key>CustomCaptionsDesc</key>
+	<string>표시할 기본 자막 언어를 지정합니다. (지원되는 경우)</string>
+	<key>Default</key>
+	<string>기본값</string>
+	<key>DefaultPlaybackRate</key>
+	<string>기본 재생 속도</string>
+	<key>DefaultPlaybackRateDesc</key>
+	<string>기본 재생 속도를 변경합니다.</string>
+	<key>Delete</key>
+	<string>삭제</string>
+	<key>DeselectAll</key>
+	<string>전체 선택 해제</string>
+	<key>DevContribution</key>
+	<string>개발 기여</string>
+	<key>Developer</key>
+	<string>개발자</string>
+	<key>Disable</key>
+	<string>비활성화</string>
+	<key>DisableAmbientMode</key>
+	<string>앰비언트 모드 비활성화</string>
+	<key>DisableAmbientModeDesc</key>
+	<string>플레이어 및 플레이어 하단 영역의 앰비언트 모드를 비활성화합니다.</string>
+	<key>DisableAutoCaptions</key>
+	<string>자동 자막 비활성화</string>
+	<key>DisableAutoCaptionsDesc</key>
+	<string>자막 자동 활성화를 막습니다.</string>
+	<key>DisableAutoplay</key>
+	<string>자동재생 비활성화</string>
+	<key>DisableAutoplayDesc</key>
+	<string>동영상 열기 후 자동 재생을 막습니다.</string>
+	<key>DisableRTL</key>
+	<string>RTL 서식 비활성화</string>
+	<key>DisableRTLDesc</key>
+	<string>RTL(오른쪽에서 왼쪽) 언어를 강제로 LTR(왼쪽에서 오른쪽) 형식으로 표시합니다.</string>
+	<key>Disabled</key>
+	<string>비활성화</string>
+	<key>DiscordRPC</key>
+	<string>Discord RPC 연동</string>
+	<key>DonateDesc</key>
+	<string>여러분의 지원이 큰 힘이 됩니다.</string>
+	<key>DonationReminder</key>
+	<string>여러분의 지원이 YouTube Plus를 더욱 발전시키는 데 큰 힘이 됩니다.
+
+YouTube Plus 설정에서 후원하거나 이 알림을 비활성화할 수 있습니다. 감사합니다💜</string>
+	<key>Done</key>
+	<string>완료</string>
+	<key>DontSnap2Chapter</key>
+	<string>챕터 스냅 비활성화</string>
+	<key>DontSnap2ChapterDesc</key>
+	<string>두 번 탭 제스처로 다음 에피소드로 건너뛰는 기능을 비활성화합니다.</string>
+	<key>Download</key>
+	<string>다운로드</string>
+	<key>Download.Failed</key>
+	<string>다운로드 실패. 오류 코드: %@</string>
+	<key>DownloadAudio</key>
+	<string>오디오 다운로드</string>
+	<key>DownloadCaptions</key>
+	<string>자막 다운로드</string>
+	<key>DownloadCompleted</key>
+	<string>다운로드 완료</string>
+	<key>DownloadLater</key>
+	<string>나중에 다운로드</string>
+	<key>DownloadManager</key>
+	<string>다운로드 관리자</string>
+	<key>DownloadManagerDesc</key>
+	<string>플레이어 하단의 "오프라인 저장" 버튼을 다운로드 관리자로 대체합니다. 동영상, 오디오, 썸네일 이미지 다운로드 및 동영상 정보 복사가 가능합니다.</string>
+	<key>DownloadPlaylist</key>
+	<string>재생목록 다운로드</string>
+	<key>DownloadThumbnail</key>
+	<string>썸네일 저장</string>
+	<key>DownloadVideo</key>
+	<string>동영상 다운로드</string>
+	<key>Downloading</key>
+	<string>다운로드</string>
+	<key>DownloadingAudio</key>
+	<string>오디오 다운로드 중</string>
+	<key>DownloadingVideo</key>
+	<string>동영상 다운로드 중</string>
+	<key>Downloads.Added</key>
+	<string>다운로드 목록에 추가됨</string>
+	<key>Downloads.All</key>
+	<string>전체</string>
+	<key>Downloads.AlreadyDownloaded</key>
+	<string>이미 모두 다운로드됨</string>
+	<key>Downloads.Audio</key>
+	<string>오디오</string>
+	<key>Downloads.DeletePlaylist</key>
+	<string>재생목록을 삭제할까요?</string>
+	<key>Downloads.DeletePlaylist.Message</key>
+	<string>관련된 모든 다운로드가 제거됩니다.</string>
+	<key>Downloads.Deleted</key>
+	<string>삭제됨</string>
+	<key>Downloads.DeselectAll</key>
+	<string>전체 선택 해제</string>
+	<key>Downloads.Downloading</key>
+	<string>다운로드 중</string>
+	<key>Downloads.Duplicate.Message</key>
+	<string>별도의 사본으로 저장됩니다. 계속할까요?</string>
+	<key>Downloads.Duplicate.Playlist</key>
+	<string>이 재생목록은 이미 다운로드 목록에 있습니다.</string>
+	<key>Downloads.Duplicate.Playlist.Message</key>
+	<string>이미 다운로드된 파일은 건너뛰고 없는 파일만 새로 받아옵니다. 계속할까요?</string>
+	<key>Downloads.Duplicate.Video</key>
+	<string>이 동영상은 이미 다운로드 목록에 있습니다.</string>
+	<key>Downloads.Empty</key>
+	<string>아직 다운로드한 항목이 없습니다.</string>
+	<key>Downloads.Error.Offline</key>
+	<string>연결 없음</string>
+	<key>Downloads.Error.Timeout</key>
+	<string>시간 초과</string>
+	<key>Downloads.Interrupted</key>
+	<string>중단됨</string>
+	<key>Downloads.Largest</key>
+	<string>큰 용량순</string>
+	<key>Downloads.Menu.AllDownloads</key>
+	<string>모든 다운로드</string>
+	<key>Downloads.Menu.MoveTo</key>
+	<string>이동…</string>
+	<key>Downloads.Menu.MoveToPrivate</key>
+	<string>비공개 섹션으로 이동</string>
+	<key>Downloads.Menu.MoveToPublic</key>
+	<string>다시 공개 섹션으로 이동</string>
+	<key>Downloads.Menu.OpenInYouTube</key>
+	<string>YouTube에서 동영상 열기</string>
+	<key>Downloads.Menu.OpenPlaylist</key>
+	<string>YouTube에서 재생목록 열기</string>
+	<key>Downloads.Menu.Reencode</key>
+	<string>재인코딩</string>
+	<key>Downloads.Menu.Rename</key>
+	<string>이름 변경</string>
+	<key>Downloads.Menu.SaveToPhotos</key>
+	<string>사진 앱에 저장</string>
+	<key>Downloads.Menu.Share</key>
+	<string>공유</string>
+	<key>Downloads.Menu.VisitChannel</key>
+	<string>크리에이터 프로필 방문</string>
+	<key>Downloads.Moved</key>
+	<string>이동됨</string>
+	<key>Downloads.MovedToPrivate</key>
+	<string>비공개로 이동됨</string>
+	<key>Downloads.MovedToPublic</key>
+	<string>다시 공개로 이동됨</string>
+	<key>Downloads.Newest</key>
+	<string>최신순</string>
+	<key>Downloads.Oldest</key>
+	<string>오래된순</string>
+	<key>Downloads.ParallelConversions</key>
+	<string>동시 처리</string>
+	<key>Downloads.ParallelConversionsDesc</key>
+	<string>한 번에 병합, 자르기 또는 재인코딩할 파일 개수입니다. 여러 개를 동시에 처리하면 대개 하나씩 순서대로 처리하는 것보다 느립니다.</string>
+	<key>Downloads.ParallelDownloads</key>
+	<string>동시 다운로드</string>
+	<key>Downloads.ParallelDownloadsDesc</key>
+	<string>한 번에 다운로드할 파일 개수입니다. 나머지는 순서를 기다립니다.</string>
+	<key>Downloads.Paused</key>
+	<string>일시중지됨</string>
+	<key>Downloads.Playlists</key>
+	<string>재생목록</string>
+	<key>Downloads.Private</key>
+	<string>비공개</string>
+	<key>Downloads.PrivateDownload</key>
+	<string>비공개 다운로드</string>
+	<key>Downloads.Queue</key>
+	<string>대기열</string>
+	<key>Downloads.Queued</key>
+	<string>대기 중…</string>
+	<key>Downloads.SaveWithoutEncoding</key>
+	<string>재인코딩 없이 저장</string>
+	<key>Downloads.SavedForLater</key>
+	<string>나중에 다운로드하도록 저장됨</string>
+	<key>Downloads.Select</key>
+	<string>선택</string>
+	<key>Downloads.SelectAll</key>
+	<string>전체 선택</string>
+	<key>Downloads.Selected</key>
+	<string>선택 항목에 대한 작업</string>
+	<key>Downloads.Shorts</key>
+	<string>Shorts</string>
+	<key>Downloads.Smallest</key>
+	<string>작은 용량순</string>
+	<key>Downloads.StopConverting</key>
+	<string>변환을 중지할까요?</string>
+	<key>Downloads.StopConverting.Message</key>
+	<string>다운로드된 동영상과 오디오는 그대로 저장하고 나중에 다시 인코딩할 수 있습니다.</string>
+	<key>Downloads.StopOperation</key>
+	<string>중지</string>
+	<key>Downloads.StopOperation.Message</key>
+	<string>파일은 그대로 유지됩니다.</string>
+	<key>Downloads.Swipe.Channel</key>
+	<string>채널</string>
+	<key>Downloads.Swipe.Playlist</key>
+	<string>재생목록</string>
+	<key>Downloads.Swipe.Video</key>
+	<string>동영상</string>
+	<key>Downloads.Unlock</key>
+	<string>잠금 해제</string>
+	<key>Downloads.UnlockReason</key>
+	<string>비공개 다운로드 잠금 해제</string>
+	<key>Downloads.Videos</key>
+	<string>동영상</string>
+	<key>Downloads.WaitingForConversion</key>
+	<string>변환 대기 중…</string>
+	<key>Downloads.WaitingToStart</key>
+	<string>시작 대기 중</string>
+	<key>DurationBased</key>
+	<string>길이 비례형</string>
+	<key>DurationWithoutSegments</key>
+	<string>새 재생 시간 표시</string>
+	<key>DurationWithoutSegmentsDesc</key>
+	<string>구간을 제외한 총 재생 시간을 표시합니다.</string>
+	<key>EditMetadata</key>
+	<string>메타데이터 편집</string>
+	<key>EditTab</key>
+	<string>탭 편집</string>
+	<key>EmbedAutoGenCaps</key>
+	<string>자동생성/번역 자막</string>
+	<key>EmbedAutoGenCapsDesc</key>
+	<string>자동생성, 번역 및 자동 번역 자막을 자막 목록에 추가합니다.</string>
+	<key>EmbedCapsToVideos</key>
+	<string>자막 삽입</string>
+	<key>EmbedCapsToVideosDesc</key>
+	<string>선택한 자막을 동영상에 삽입합니다.</string>
+	<key>EmbedThumbnailsToVideos</key>
+	<string>썸네일 삽입</string>
+	<key>EmbedThumbnailsToVideosDesc</key>
+	<string>동영상의 썸네일을 메타데이터 썸네일로 삽입합니다.</string>
+	<key>EnableDiscordRPC</key>
+	<string>Discord RPC 활성화</string>
+	<key>EnableDiscordRPCDesc</key>
+	<string>Discord 상태에 현재 시청 중인 콘텐츠를 표시합니다.</string>
+	<key>EnableSponsorBlock</key>
+	<string>SponsorBlock 활성화</string>
+	<key>EnableSponsorBlockDesc</key>
+	<string>SponsorBlock 확장 기능을 활성화합니다.</string>
+	<key>Endcards</key>
+	<string>최종 화면/크레딧</string>
+	<key>EndcardsColor</key>
+	<string>최종 화면 구간 색상</string>
+	<key>EndcardsDesc</key>
+	<string>동영상 끝 부분에 크레딧 및/또는 최종 화면이 표시되는 구간입니다.</string>
+	<key>English</key>
+	<string>영어</string>
+	<key>EnglishNotFound</key>
+	<string>영어 오디오 트랙을 찾을 수 없습니다.</string>
+	<key>Error</key>
+	<string>오류</string>
+	<key>Error.Clipboard</key>
+	<string>오류. 자세한 정보는 클립보드를 확인하세요.</string>
+	<key>Error.FailedToImport</key>
+	<string>환경설정을 가져오지 못했습니다.</string>
+	<key>Error.Multidownloading</key>
+	<string>동시 다운로드는 아직 지원되지 않습니다.</string>
+	<key>Error.NoSpace</key>
+	<string>기기 저장 공간이 부족합니다.
+
+최소 %@의 추가 여유 공간이 필요합니다. 현재 여유 공간: %@</string>
+	<key>Error.PathIssue</key>
+	<string>오류. 최종 경로 생성 중 문제가 발생했습니다. 미디어 제목에 문제가 있나요?</string>
+	<key>Error.SbPrivateID</key>
+	<string>비공개(로컬) 사용자 ID는 최소 32자 이상이어야 합니다.</string>
+	<key>Error.SbPublicID</key>
+	<string>공개 사용자 ID는 정확히 64자여야 합니다.</string>
+	<key>Error.TryLater</key>
+	<string>미디어가 라이브 중이거나 Google 서버에서 처리 중입니다.
+
+나중에 다시 시도해 주세요.</string>
+	<key>ExitFullscreen</key>
+	<string>재생 종료 시 전체화면 해제</string>
+	<key>ExitFullscreenDesc</key>
+	<string>동영상 재생 종료 시 전체화면 모드를 해제합니다.</string>
+	<key>ExportPreferences</key>
+	<string>환경설정 내보내기</string>
+	<key>Extended</key>
+	<string>확장</string>
+	<key>FEexplore</key>
+	<string>탐색</string>
+	<key>FEhistory</key>
+	<string>시청 기록</string>
+	<key>FEhype_leaderboard</key>
+	<string>Hype</string>
+	<key>FElibrary</key>
+	<string>내 페이지</string>
+	<key>FEnotifications_inbox</key>
+	<string>알림</string>
+	<key>FEpost_home</key>
+	<string>게시물</string>
+	<key>FEshorts</key>
+	<string>Shorts</string>
+	<key>FEsubscriptions</key>
+	<string>구독</string>
+	<key>FEuploads</key>
+	<string>만들기</string>
+	<key>FEwhat_to_watch</key>
+	<string>홈</string>
+	<key>FEytp_downloads</key>
+	<string>다운로드</string>
+	<key>FeaturesNotActivated</key>
+	<string>로그인되어 있지 않습니다. YouTube Plus 기능을 이용하려면 활성화된 구독 계정으로 로그인하세요.</string>
+	<key>Feed</key>
+	<string>피드</string>
+	<key>FetchingData</key>
+	<string>동영상 데이터를 가져오는 중...</string>
+	<key>FixAlbums</key>
+	<string>앨범 아트 수정</string>
+	<key>FixAlbumsDesc</key>
+	<string>러시아 사용자의 앨범 아트 표시 문제를 수정합니다.</string>
+	<key>FixPlayback</key>
+	<string>재생 문제 해결</string>
+	<key>FixPlayback.Enabled</key>
+	<string>재생에 실패하여 재생 문제 해결 기능이 켜졌습니다. 플레이어 설정에서 끌 수 있습니다.</string>
+	<key>FixPlayback.TurnOff</key>
+	<string>지금 끄기</string>
+	<key>FixPlaybackDesc</key>
+	<string>구형 기기 및 사이드로드된 앱에서 재생 문제를 해결하는 데 도움을 줍니다. 동영상이 정상적으로 재생되는 경우 끄는 것이 좋습니다.</string>
+	<key>Floating</key>
+	<string>플로팅</string>
+	<key>FloatingKeyboard</key>
+	<string>플로팅 키보드</string>
+	<key>FloatingKeyboardDesc</key>
+	<string>플로팅 키보드를 강제로 활성화합니다. iPad 스타일 스푸핑을 사용하는 iPhone에 유용합니다. 참고: iPad 스타일 선택 시에만 작동합니다.</string>
+	<key>FollowMe</key>
+	<string>X에서 팔로우하기</string>
+	<key>ForceBestQuality</key>
+	<string>화질 고정</string>
+	<key>ForceBestQualityDesc</key>
+	<string>Shorts 화질 선택을 비활성화하고 플레이어가 자동으로 최적의 화질을 선택하도록 합니다.</string>
+	<key>Format</key>
+	<string>형식</string>
+	<key>French</key>
+	<string>프랑스어 현지화</string>
+	<key>FullscreenButton</key>
+	<string>오른쪽 방향 전체화면</string>
+	<key>FullscreenButtonDesc</key>
+	<string>회전 잠금이 켜져 있어도 YouTube 기본 버튼과 반대 방향으로 회전하는 전체화면 버튼을 추가합니다.</string>
+	<key>FullscreenToTheLeft</key>
+	<string>왼쪽 회전 시 전체화면</string>
+	<key>FullscreenToTheLeftDesc</key>
+	<string>전체화면 모드가 기본(오른쪽) 대신 왼쪽 방향으로 회전합니다.</string>
+	<key>Gradient</key>
+	<string>그라데이션</string>
+	<key>GradientColor</key>
+	<string>그라데이션 강조 색상</string>
+	<key>HideAutoplay</key>
+	<string>자동재생 스위치 숨기기</string>
+	<key>HideAutoplayDesc</key>
+	<string>오버레이에서 자동재생 스위치를 숨깁니다.</string>
+	<key>HideCarouselLens</key>
+	<string>렌즈 버튼 숨기기</string>
+	<key>HideCarouselLensDesc</key>
+	<string>일시정지 상태에서 표시되는 렌즈 버튼을 제거합니다.</string>
+	<key>HideCarouselLive</key>
+	<string>라이브 버튼 숨기기</string>
+	<key>HideCarouselLiveDesc</key>
+	<string>일시정지 상태에서 표시되는 라이브 버튼을 제거합니다.</string>
+	<key>HideCarouselShop</key>
+	<string>쇼핑 버튼 숨기기</string>
+	<key>HideCarouselShopDesc</key>
+	<string>일시정지 상태에서 표시되는 쇼핑 버튼을 제거합니다.</string>
+	<key>HideCarouselSub</key>
+	<string>구독 버튼 숨기기</string>
+	<key>HideCarouselSubDesc</key>
+	<string>일시정지 상태에서 표시되는 구독 버튼을 제거합니다.</string>
+	<key>HideCarouselTrends</key>
+	<string>트렌드 버튼 숨기기</string>
+	<key>HideCarouselTrendsDesc</key>
+	<string>일시정지 상태에서 표시되는 트렌드 버튼을 제거합니다.</string>
+	<key>HideLibraryFooter</key>
+	<string>탭 바의 첫 번째 탭을 길게 눌러서도 탭 설정에 접근할 수 있습니다.</string>
+	<key>HideOverlayTitle</key>
+	<string>동영상 제목 숨기기</string>
+	<key>HideOverlayTitleDesc</key>
+	<string>전체화면 오버레이에서 동영상 제목을 숨깁니다.</string>
+	<key>HidePrevNext</key>
+	<string>이전/다음 버튼 숨기기</string>
+	<key>HidePrevNextDesc</key>
+	<string>오버레이에서 이전/다음 동영상 버튼을 숨깁니다.</string>
+	<key>HideShorts</key>
+	<string>Shorts 동영상 숨기기</string>
+	<key>HideShortsAudio</key>
+	<string>오디오 표시 숨기기</string>
+	<key>HideShortsAudioButton</key>
+	<string>오디오 버튼 숨기기</string>
+	<key>HideShortsAudioButtonDesc</key>
+	<string>액션 바에서 오디오 버튼을 제거합니다.</string>
+	<key>HideShortsAudioDesc</key>
+	<string>Shorts에 사용된 오디오를 나타내는 표시를 제거합니다.</string>
+	<key>HideShortsCommentBar</key>
+	<string>댓글 바 숨기기</string>
+	<key>HideShortsCommentBarDesc</key>
+	<string>사용자 프로필에서 재생되는 Shorts의 댓글 바를 제거합니다.</string>
+	<key>HideShortsComments</key>
+	<string>댓글 버튼 숨기기</string>
+	<key>HideShortsCommentsDesc</key>
+	<string>액션 바에서 댓글 버튼을 제거합니다.</string>
+	<key>HideShortsDesc</key>
+	<string>홈 탭, 추천 동영상 등에서 Shorts 동영상을 숨깁니다.</string>
+	<key>HideShortsDescription</key>
+	<string>설명 숨기기</string>
+	<key>HideShortsDescriptionDesc</key>
+	<string>Shorts 설명을 제거합니다.</string>
+	<key>HideShortsDownload</key>
+	<string>다운로드 버튼 숨기기</string>
+	<key>HideShortsDownloadDesc</key>
+	<string>액션 바에서 YouTube Plus 다운로드 버튼을 제거합니다.</string>
+	<key>HideShortsLike</key>
+	<string>좋아요 버튼 숨기기</string>
+	<key>HideShortsLikeDesc</key>
+	<string>액션 바에서 좋아요 버튼을 제거합니다.</string>
+	<key>HideShortsLogo</key>
+	<string>Shorts 로고 숨기기</string>
+	<key>HideShortsLogoDesc</key>
+	<string>왼쪽 상단의 Shorts 로고를 숨깁니다.</string>
+	<key>HideShortsMore</key>
+	<string>더보기(⋮) 버튼 숨기기</string>
+	<key>HideShortsMoreDesc</key>
+	<string>Shorts 오버레이에서 더보기(⋮) 버튼을 숨깁니다. 화면을 길게 눌러서도 접근할 수 있습니다.</string>
+	<key>HideShortsMute</key>
+	<string>음소거 버튼 숨기기</string>
+	<key>HideShortsMuteDesc</key>
+	<string>Shorts 상단 바에서 음소거 전환 버튼을 숨깁니다.</string>
+	<key>HideShortsProducts</key>
+	<string>상품 숨기기</string>
+	<key>HideShortsProductsDesc</key>
+	<string>크리에이터가 추가한 상품 스티커를 숨깁니다.</string>
+	<key>HideShortsRemix</key>
+	<string>리믹스 버튼 숨기기</string>
+	<key>HideShortsRemixDesc</key>
+	<string>액션 바에서 리믹스 버튼을 제거합니다.</string>
+	<key>HideShortsSearch</key>
+	<string>검색 버튼 숨기기</string>
+	<key>HideShortsSearchDesc</key>
+	<string>Shorts 오버레이에서 검색 버튼을 숨깁니다.</string>
+	<key>HideShortsShare</key>
+	<string>공유 버튼 숨기기</string>
+	<key>HideShortsShareDesc</key>
+	<string>액션 바에서 공유 버튼을 제거합니다.</string>
+	<key>HideShortsSource</key>
+	<string>원본 링크 버튼 숨기기</string>
+	<key>HideShortsSourceDesc</key>
+	<string>원본 동영상 또는 다른 Shorts 동영상으로 이동하는 버튼을 제거합니다.</string>
+	<key>HideShortsSubscribe</key>
+	<string>구독 버튼 숨기기</string>
+	<key>HideShortsSubscribeDesc</key>
+	<string>사용자 이름 옆의 구독 버튼을 제거합니다.</string>
+	<key>HideShortsSuggestion</key>
+	<string>추천 버튼 숨기기</string>
+	<key>HideShortsSuggestionDesc</key>
+	<string>재생목록에 저장, Super Thanks 등 추천 버튼을 제거합니다.</string>
+	<key>HideShortsUsername</key>
+	<string>채널명 숨기기</string>
+	<key>HideShortsUsernameDesc</key>
+	<string>채널 이름을 제거합니다.</string>
+	<key>HideSortComments</key>
+	<string>댓글 헤더 숨기기</string>
+	<key>HideSortCommentsDesc</key>
+	<string>댓글 정렬 헤더(인기순, 최신순)를 숨겨 표시되지 않도록 합니다.</string>
+	<key>HideSubs</key>
+	<string>자막 버튼 숨기기</string>
+	<key>HideSubsDesc</key>
+	<string>오버레이에서 자막 버튼을 숨깁니다.</string>
+	<key>Highlight</key>
+	<string>하이라이트</string>
+	<key>HighlightColor</key>
+	<string>하이라이트 구간 색상</string>
+	<key>HighlightDesc</key>
+	<string>동영상의 핵심 또는 하이라이트로 바로 이동하는 데 사용합니다.</string>
+	<key>HoldToSpeed</key>
+	<string>길게 눌러 빠르게 재생</string>
+	<key>HoldToSpeedDesc</key>
+	<string>플레이어를 길게 눌렀을 때 적용될 재생 속도를 설정합니다.
+
+표준: 0.25배~5배 (고정 단계)
+확장: 0.25배~10배 (0.05배 단계)</string>
+	<key>IgnoreAutoDub</key>
+	<string>자동 더빙 트랙 무시</string>
+	<key>IgnoreAutoDubDesc</key>
+	<string>기본 언어 트랙이 자동 더빙인 경우 수동 선택을 건너뜁니다.</string>
+	<key>ImportPreferences</key>
+	<string>환경설정 가져오기</string>
+	<key>InactiveTabs</key>
+	<string>비활성 탭</string>
+	<key>Independent</key>
+	<string>독립형</string>
+	<key>Interaction</key>
+	<string>상호작용 유도</string>
+	<key>InteractionColor</key>
+	<string>상호작용 구간 색상</string>
+	<key>InteractionDesc</key>
+	<string>좋아요, 구독 또는 유료·무료 플랫폼에서의 상호작용(예: 동영상 클릭)을 명시적으로 유도하는 구간입니다.</string>
+	<key>Interface</key>
+	<string>인터페이스</string>
+	<key>InterfaceStyle</key>
+	<string>인터페이스 스타일</string>
+	<key>Intro</key>
+	<string>인터미션/인트로 애니메이션</string>
+	<key>IntroColor</key>
+	<string>인트로 구간 색상</string>
+	<key>IntroDesc</key>
+	<string>동일한 크리에이터의 다른 동영상에서도 볼 수 있는 애니메이션, 정지 화면 또는 클립이 포함된 구간으로 주로 동영상 시작 부분에 있습니다.</string>
+	<key>Italian</key>
+	<string>이탈리아어 현지화</string>
+	<key>Japanese</key>
+	<string>일본어 현지화</string>
+	<key>Jokes</key>
+	<string>잡담/개그</string>
+	<key>JokesColor</key>
+	<string>잡담 구간 색상</string>
+	<key>JokesDesc</key>
+	<string>잡담/개그는 동영상의 주요 내용을 이해하는 데 필요하지 않으며 단순히 분위기를 위해 추가된 장면입니다.</string>
+	<key>KeepPlaylistsInSubscriptions</key>
+	<string>구독 탭에 재생목록 유지</string>
+	<key>KeepPlaylistsInSubscriptionsDesc</key>
+	<string>구독 탭에서 재생목록이 제거되지 않도록 합니다.</string>
+	<key>KeepSubsShorts</key>
+	<string>구독 탭에서 Shorts 유지</string>
+	<key>KeepSubsShortsDesc</key>
+	<string>구독 탭에서 Shorts가 제거되지 않도록 합니다.</string>
+	<key>Korean</key>
+	<string>한국어 현지화</string>
+	<key>Language</key>
+	<string>언어</string>
+	<key>LeftSide</key>
+	<string>왼쪽</string>
+	<key>LeftSideGesture</key>
+	<string>왼쪽 제스처</string>
+	<key>LeftSideGestureDesc</key>
+	<string>화면 왼쪽에서 위아래로 스와이프하여 선택한 설정을 조절합니다.</string>
+	<key>LibraryAdded</key>
+	<string>"내 페이지" 탭이 복원되었습니다.</string>
+	<key>LibraryRemoved</key>
+	<string>"내 페이지" 탭이 제거되었습니다.</string>
+	<key>LinkDetected</key>
+	<string>YouTube 관련 링크가 감지되었습니다. YouTube에서 여시겠습니까?</string>
+	<key>LiquidGlass</key>
+	<string>Liquid Glass</string>
+	<key>LiquidGlassDesc</key>
+	<string>일부 요소를 Liquid Glass 스타일에 맞게 조정합니다.</string>
+	<key>Localizations</key>
+	<string>현지화 작성자</string>
+	<key>LockButton</key>
+	<string>잠금 버튼</string>
+	<key>LockButtonDesc</key>
+	<string>오버레이 화면을 잠그고 전체화면 모드로 전환하는 버튼을 표시합니다.</string>
+	<key>LogIn</key>
+	<string>로그인</string>
+	<key>LogOut</key>
+	<string>로그아웃</string>
+	<key>LogOutMessage</key>
+	<string>계속하시겠습니까?</string>
+	<key>LogOutTitle</key>
+	<string>로그아웃</string>
+	<key>LoginInfo</key>
+	<string>Google 계정 로그인 후 앱을 재시작해야 합니다.</string>
+	<key>LogoImage</key>
+	<string>로고 이미지</string>
+	<key>LogoImageDesc</key>
+	<string>탐색 바의 YouTube 로고를 선택한 이미지로 교체합니다.</string>
+	<key>Loop</key>
+	<string>반복</string>
+	<key>LoopButton</key>
+	<string>반복 버튼</string>
+	<key>LoopButtonDesc</key>
+	<string>현재 동영상을 반복 재생하는 버튼을 표시합니다.</string>
+	<key>Main</key>
+	<string>메인</string>
+	<key>MainColor</key>
+	<string>기본 색상</string>
+	<key>ManageAccount</key>
+	<string>계정 관리</string>
+	<key>ManageCache</key>
+	<string>캐시 관리</string>
+	<key>ManagePreferences</key>
+	<string>환경설정 관리</string>
+	<key>MediaNotFound</key>
+	<string>미디어를 찾을 수 없습니다.</string>
+	<key>MetadataAlbum</key>
+	<string>앨범</string>
+	<key>MetadataArtist</key>
+	<string>아티스트</string>
+	<key>MetadataCover</key>
+	<string>커버</string>
+	<key>MetadataRemoveCover</key>
+	<string>커버 제거</string>
+	<key>MetadataTitle</key>
+	<string>제목</string>
+	<key>MetadataYear</key>
+	<string>연도</string>
+	<key>MinimumSkipDuration</key>
+	<string>최소 건너뛰기 시간</string>
+	<key>Miniplayer</key>
+	<string>미니 플레이어 활성화</string>
+	<key>MiniplayerDesc</key>
+	<string>어린이 대상 동영상 등 기본적으로 미니 플레이어를 지원하지 않는 동영상에서도 미니 플레이어를 활성화합니다.</string>
+	<key>MiniplayerStyle</key>
+	<string>미니 플레이어 스타일</string>
+	<key>MiniplayerStyleDesc</key>
+	<string>플로팅 모드 전환 시 앱을 재시작해야 합니다.</string>
+	<key>MusicOfftopic</key>
+	<string>음악: 비음악 구간</string>
+	<key>MusicOfftopicColor</key>
+	<string>비음악 구간 색상</string>
+	<key>MusicOfftopicDesc</key>
+	<string>음악이 주 콘텐츠인 동영상에만 사용합니다.</string>
+	<key>MuteButton</key>
+	<string>음소거 버튼</string>
+	<key>MuteButtonDesc</key>
+	<string>오버레이에 음소거/음소거 해제 버튼을 표시합니다.</string>
+	<key>NativeShare</key>
+	<string>시스템 공유 시트</string>
+	<key>NativeShareDesc</key>
+	<string>시스템 공유 시트를 사용하여 미디어를 공유합니다.</string>
+	<key>Navbar</key>
+	<string>탐색 바</string>
+	<key>No</key>
+	<string>아니요</string>
+	<key>NoAutonavEndScreenCards</key>
+	<string>자동재생 최종 화면 숨기기</string>
+	<key>NoAutonavEndScreenCardsDesc</key>
+	<string>재생 종료 후 다음에 볼 수 있는 동영상을 보여주는 화면을 숨깁니다. 이 옵션을 활성화하면 자동재생도 꺼집니다.</string>
+	<key>NoCaptions</key>
+	<string>자막 추가 안 함</string>
+	<key>NoContentWarning</key>
+	<string>콘텐츠 경고 건너뛰기</string>
+	<key>NoContentWarningDesc</key>
+	<string>민감한 콘텐츠 경고 메시지를 건너뜁니다.</string>
+	<key>NoDarkBg</key>
+	<string>어두운 배경 제거</string>
+	<key>NoDarkBgDesc</key>
+	<string>오버레이의 어두운 배경을 제거합니다.</string>
+	<key>NoDonationReminder</key>
+	<string>후원 알림 비활성화</string>
+	<key>NoDonationReminderDesc</key>
+	<string>가끔 표시되는 후원 알림을 끕니다.</string>
+	<key>NoDoubleTap2Seek</key>
+	<string>두 번 탭 탐색 비활성화</string>
+	<key>NoDoubleTap2SeekDesc</key>
+	<string>두 번 탭으로 탐색하는 제스처를 비활성화합니다.</string>
+	<key>NoEndScreenCards</key>
+	<string>최종 화면 숨기기</string>
+	<key>NoEndScreenCardsDesc</key>
+	<string>동영상 끝부분의 최종 화면(썸네일)을 숨깁니다.</string>
+	<key>NoFreeZoom</key>
+	<string>자유 확대 제스처 비활성화</string>
+	<key>NoFreeZoomDesc</key>
+	<string>새로운 자유 확대 제스처를 비활성화합니다.</string>
+	<key>NoFullscreenActions</key>
+	<string>전체화면 액션 비활성화</string>
+	<key>NoFullscreenActionsDesc</key>
+	<string>전체화면 모드에서 액션 패널을 비활성화합니다.</string>
+	<key>NoHints</key>
+	<string>힌트 비활성화</string>
+	<key>NoHintsDesc</key>
+	<string>재생 중 오른쪽 상단에 표시되는 크리에이터 힌트를 비활성화합니다.</string>
+	<key>NoHudMsgs</key>
+	<string>스낵 바 비활성화</string>
+	<key>NoHudMsgsDesc</key>
+	<string>YouTube의 화면 HUD 메시지 표시를 차단합니다.</string>
+	<key>NoLinkTracking</key>
+	<string>링크 추적 비활성화</string>
+	<key>NoLinkTrackingDesc</key>
+	<string>링크를 탭할 때 추적 정보가 전송되는 것을 차단합니다. Google 리디렉션 없이 링크를 직접 엽니다.</string>
+	<key>NoLogo</key>
+	<string>로고 제거</string>
+	<key>NoMoreVideosButton</key>
+	<string>동영상 더보기 버튼 숨기기</string>
+	<key>NoMoreVideosButtonDesc</key>
+	<string>전체화면 모드에서 동영상 더보기 버튼을 숨깁니다.</string>
+	<key>NoPromotionCards</key>
+	<string>유료 프로모션 카드 숨기기</string>
+	<key>NoPromotionCardsDesc</key>
+	<string>유료 프로모션이 포함된 동영상의 "유료 광고 포함" 카드를 숨깁니다.</string>
+	<key>NoRelatedVids</key>
+	<string>오버레이 관련 동영상 숨기기</string>
+	<key>NoRelatedVidsDesc</key>
+	<string>위로 스와이프하면 표시되는 오버레이의 관련 동영상을 제거합니다.</string>
+	<key>NoRelatedWatchNexts</key>
+	<string>플레이어 하단 동영상 모두 숨기기</string>
+	<key>NoRelatedWatchNextsDesc</key>
+	<string>플레이어 하단의 모든 동영상을 숨기고 동영상 정보와 댓글 섹션만 표시합니다.</string>
+	<key>NoSearchHistory</key>
+	<string>검색 기록 숨기기</string>
+	<key>NoSearchHistoryDesc</key>
+	<string>검색 기록과 추천 검색어를 화면에서 숨깁니다. 참고: 다른 YouTube 클라이언트에서는 검색 기록에 계속 접근할 수 있습니다.</string>
+	<key>NoSegments</key>
+	<string>없음</string>
+	<key>NoShareChunk</key>
+	<string>공유 식별자 제거</string>
+	<key>NoShareChunkDesc</key>
+	<string>공유 링크에서 "si=식별자" 매개변수를 제거합니다. YouTube 공유 메뉴가 개선됨에 따라 "기본 공유 시트" 옵션의 좋은 대안입니다.</string>
+	<key>NoSharePlayPrompt</key>
+	<string>SharePlay 제안 안 함</string>
+	<key>NoSharePlayPromptDesc</key>
+	<string>FaceTime 통화 중 시청할 때 YouTube에서 SharePlay 시작을 묻지 않습니다. 다른 사람이 시작한 SharePlay에는 계속 참여할 수 있습니다.</string>
+	<key>NoSubUnderPlayer</key>
+	<string>"구독" 버튼 제거</string>
+	<key>NoSubUnderPlayerDesc</key>
+	<string>플레이어 하단의 "구독" 버튼을 제거합니다.</string>
+	<key>NoSubbar</key>
+	<string>카테고리 바 숨기기</string>
+	<key>NoSubbarDesc</key>
+	<string>탐색 바 아래의 카테고리 바(전체, 새로운 맞춤 동영상, 라이브 등)를 숨깁니다.</string>
+	<key>NoSubsBar</key>
+	<string>구독 바 숨기기</string>
+	<key>NoSubsBarDesc</key>
+	<string>"구독" 탭에서 구독 중인 채널이 표시된 바와 그 아래의 항목들을 숨깁니다.</string>
+	<key>NoTwoFingerSnapToChapter</key>
+	<string>두 손가락 두 번 탭 비활성화</string>
+	<key>NoTwoFingerSnapToChapterDesc</key>
+	<string>두 손가락으로 두 번 탭하여 챕터로 이동하는 제스처를 비활성화합니다.</string>
+	<key>NoWatermarks</key>
+	<string>워터마크 숨기기</string>
+	<key>NoWatermarksDesc</key>
+	<string>플레이어에서 채널 워터마크를 숨깁니다.</string>
+	<key>NothingToShowInMenu</key>
+	<string>이 컨텍스트 메뉴에 표시할 항목이 없습니다.</string>
+	<key>NotifyUpdates</key>
+	<string>업데이트 알림</string>
+	<key>NotifyUpdatesDesc</key>
+	<string>트윅의 새 버전이 있을 때 알림을 표시합니다.</string>
+	<key>OldYTUI</key>
+	<string>이전 UI</string>
+	<key>OldYTUIDesc</key>
+	<string>YouTube 버전을 스푸핑하여 이전 인터페이스를 표시합니다.</string>
+	<key>OledKeyboard</key>
+	<string>OLED 키보드</string>
+	<key>OledKeyboardDesc</key>
+	<string>어두운 키보드에 OLED 검정 테마를 적용합니다.</string>
+	<key>OledTheme</key>
+	<string>OLED 테마</string>
+	<key>OledThemeDesc</key>
+	<string>모든 어두운 색상을 순수 검정으로 변경합니다.</string>
+	<key>OpenAsRegularVideo</key>
+	<string>일반 동영상으로 재생</string>
+	<key>OpenLink</key>
+	<string>링크 열기</string>
+	<key>OpenSourceLibs</key>
+	<string>오픈 소스 라이브러리</string>
+	<key>OpenVidsInYTPlus</key>
+	<string>동영상을 YTPlus 플레이어로 열기</string>
+	<key>OpenVidsInYTPlusDesc</key>
+	<string>피드의 동영상을 YTPlus 플레이어로 엽니다.</string>
+	<key>Original</key>
+	<string>원본</string>
+	<key>Other</key>
+	<string>기타</string>
+	<key>Overlay</key>
+	<string>오버레이</string>
+	<key>OverlayButtonsOrder</key>
+	<string>오버레이 버튼 순서</string>
+	<key>OverlayButtonsOrderDesc</key>
+	<string>플레이어 오버레이에 표시되는 YTPlus 버튼의 순서를 설정합니다.</string>
+	<key>Parental.ChangePin</key>
+	<string>암호 변경</string>
+	<key>Parental.Channels</key>
+	<string>채널</string>
+	<key>Parental.Channels.Add</key>
+	<string>채널 추가</string>
+	<key>Parental.Channels.AddDesc</key>
+	<string>채널 링크 또는 @핸들을 붙여넣으세요.</string>
+	<key>Parental.Channels.Added</key>
+	<string>%@ 채널이 목록에 추가되었습니다</string>
+	<key>Parental.Channels.Allow</key>
+	<string>채널 허용</string>
+	<key>Parental.Channels.Allowed</key>
+	<string>허용된 채널</string>
+	<key>Parental.Channels.Allowlist</key>
+	<string>허용 목록</string>
+	<key>Parental.Channels.Block</key>
+	<string>채널 차단</string>
+	<key>Parental.Channels.Blocked</key>
+	<string>차단된 채널</string>
+	<key>Parental.Channels.Blocklist</key>
+	<string>차단 목록</string>
+	<key>Parental.Channels.Empty</key>
+	<string>목록이 비어 있습니다. 시청 기록에서도 채널을 추가할 수 있습니다.</string>
+	<key>Parental.Channels.Mode</key>
+	<string>채널 필터</string>
+	<key>Parental.Channels.ModeDesc</key>
+	<string>차단 목록은 선택한 채널의 시청을 막고, 허용 목록은 선택한 채널만 시청할 수 있게 합니다. 동영상 또는 채널 페이지를 열 때 제한이 적용됩니다. 피드에서 동영상이 재생되지 않게 하려면 YouTube 설정 → 재생 → 피드에서 재생에서 끄세요.</string>
+	<key>Parental.Channels.NotFound</key>
+	<string>채널을 찾을 수 없습니다</string>
+	<key>Parental.Channels.Off</key>
+	<string>끄기</string>
+	<key>Parental.Channels.Unavailable</key>
+	<string>이 채널은 사용할 수 없습니다</string>
+	<key>Parental.EnterPin</key>
+	<string>암호 입력</string>
+	<key>Parental.EnterRecoveryDesc</key>
+	<string>자녀 보호를 끄려면 복구 코드를 입력하세요.</string>
+	<key>Parental.Footer</key>
+	<string>YouTube 및 YouTube Plus 설정, 계정 전환, 탭 바 메뉴를 사용하려면 암호가 필요합니다. 앱이 삭제되거나 교체되는 것을 막으려면 iOS 스크린 타임을 사용하세요.</string>
+	<key>Parental.Forgot</key>
+	<string>잊으셨나요?</string>
+	<key>Parental.History</key>
+	<string>시청 기록</string>
+	<key>Parental.History.Clear</key>
+	<string>시청 기록 지우기</string>
+	<key>Parental.History.ClearDesc</key>
+	<string>모든 항목이 삭제됩니다. 이 작업은 되돌릴 수 없습니다.</string>
+	<key>Parental.History.Empty</key>
+	<string>시청 기록이 비어 있습니다</string>
+	<key>Parental.HistoryDesc</key>
+	<string>자녀 보호가 켜져 있는 동안 10초 넘게 시청한 동영상과 Shorts입니다.</string>
+	<key>Parental.Hours</key>
+	<string>허용 시간대</string>
+	<key>Parental.Hours.Blocked</key>
+	<string>지금은 사용할 수 없습니다</string>
+	<key>Parental.Hours.BlockedDesc</key>
+	<string>YouTube는 %@부터 %@까지 사용할 수 있습니다.</string>
+	<key>Parental.Hours.GrantUntil</key>
+	<string>%@까지 허용됨</string>
+	<key>Parental.HoursDesc</key>
+	<string>이 시간대 외에는 YouTube가 차단됩니다.</string>
+	<key>Parental.HoursFrom</key>
+	<string>시작</string>
+	<key>Parental.HoursTo</key>
+	<string>종료</string>
+	<key>Parental.Limit</key>
+	<string>일일 사용 한도</string>
+	<key>Parental.Limit.Extend</key>
+	<string>시간 추가</string>
+	<key>Parental.Limit.NoLimitShort</key>
+	<string>제한 없음</string>
+	<key>Parental.Limit.NoLimitToday</key>
+	<string>오늘 남은 시간 동안 제한 없음</string>
+	<key>Parental.Limit.Off</key>
+	<string>제한 없음</string>
+	<key>Parental.Limit.Reached</key>
+	<string>오늘 사용 시간이 종료되었습니다</string>
+	<key>Parental.Limit.ReachedDesc</key>
+	<string>일일 사용 한도는 %@입니다.</string>
+	<key>Parental.Limit.Restore</key>
+	<string>제한 복원</string>
+	<key>Parental.Limit.RestoreAction</key>
+	<string>복원</string>
+	<key>Parental.Limit.RestoreDesc</key>
+	<string>오늘 추가한 시간과 해제한 제한이 취소됩니다.</string>
+	<key>Parental.Limit.Today</key>
+	<string>오늘</string>
+	<key>Parental.Limit.UsedOf</key>
+	<string>%@ / %@</string>
+	<key>Parental.Limit.Warning</key>
+	<string>5분 남았습니다</string>
+	<key>Parental.LimitDesc</key>
+	<string>하루에 YouTube를 사용할 수 있는 시간입니다. 앱이 화면에 열려 있는 시간만 집계되며, 자정에 초기화됩니다.</string>
+	<key>Parental.Links</key>
+	<string>외부 링크 차단</string>
+	<key>Parental.Links.Blocked</key>
+	<string>링크가 차단됨</string>
+	<key>Parental.Links.Open</key>
+	<string>암호로 열기</string>
+	<key>Parental.LinksDesc</key>
+	<string>설명과 댓글의 링크는 암호 없이는 브라우저나 다른 앱에서 열리지 않습니다.</string>
+	<key>Parental.LockNow</key>
+	<string>지금 잠그기</string>
+	<key>Parental.LockNowDesc</key>
+	<string>설정 접근을 지금 닫으시겠습니까? 다시 암호가 필요합니다.</string>
+	<key>Parental.LockedOut</key>
+	<string>시도 횟수가 너무 많습니다. %@ 후에 다시 시도하세요</string>
+	<key>Parental.NewPin</key>
+	<string>암호</string>
+	<key>Parental.RecoveryCode</key>
+	<string>복구 코드</string>
+	<key>Parental.RecoveryCodeDesc</key>
+	<string>이 코드를 안전한 곳에 보관하세요. 암호를 잊어버렸을 때 자녀 보호를 끌 수 있는 유일한 방법이며, 다시 표시되지 않습니다.</string>
+	<key>Parental.RepeatPin</key>
+	<string>암호 확인</string>
+	<key>Parental.RestrictedMode</key>
+	<string>제한 모드</string>
+	<key>Parental.RestrictedModeDesc</key>
+	<string>YouTube의 자체 제한 모드를 켭니다.</string>
+	<key>Parental.SaveFailed</key>
+	<string>키체인에 암호를 저장하지 못했습니다</string>
+	<key>Parental.SetPin</key>
+	<string>암호 설정</string>
+	<key>Parental.SetPinDesc</key>
+	<string>4자리 또는 6자리 암호를 두 번 입력하세요.</string>
+	<key>Parental.TimeLimits</key>
+	<string>시간 제한</string>
+	<key>Parental.Title</key>
+	<string>자녀 보호</string>
+	<key>Parental.TurnOff</key>
+	<string>자녀 보호 끄기</string>
+	<key>Parental.TurnOn</key>
+	<string>자녀 보호 켜기</string>
+	<key>Parental.TurnedOff</key>
+	<string>자녀 보호가 꺼졌습니다</string>
+	<key>Parental.UnlockedFor</key>
+	<string>접근 허용됨 · %@</string>
+	<key>Parental.WrongPin</key>
+	<string>암호가 올바르지 않습니다</string>
+	<key>ParsingCaptions</key>
+	<string>자막 분석 중</string>
+	<key>ParsingTranscript</key>
+	<string>스크립트 분석 중</string>
+	<key>PauseOnOverlay</key>
+	<string>오버레이 표시 시 일시정지</string>
+	<key>PauseOnOverlayDesc</key>
+	<string>오버레이가 나타나면 재생을 일시정지합니다.</string>
+	<key>PersistentProgressBar</key>
+	<string>항상 진행 바 표시</string>
+	<key>PersistentProgressBarDesc</key>
+	<string>플레이어에서 항상 진행 바를 표시합니다.</string>
+	<key>PiPButton</key>
+	<string>화면 속 화면(PiP) 버튼</string>
+	<key>PiPButtonDesc</key>
+	<string>화면 최소화를 위한 화면 속 화면(PiP) 켜기/끄기 버튼을 표시합니다.</string>
+	<key>PinchToFullscreenShorts</key>
+	<string>오므려서 전체화면</string>
+	<key>PinchToFullscreenShortsDesc</key>
+	<string>오므리기/펼치기 제스처로 오버레이 표시를 조절하여 Shorts를 전체 화면으로 볼 수 있습니다.</string>
+	<key>PlayInExternalPlayer</key>
+	<string>외부 플레이어로 재생</string>
+	<key>PlayInInfuse</key>
+	<string>Infuse로 재생</string>
+	<key>PlayInSystemPlayer</key>
+	<string>시스템 플레이어로 재생</string>
+	<key>PlayInVLC</key>
+	<string>VLC로 재생</string>
+	<key>PlaybackMode</key>
+	<string>재생 완료 후 동작</string>
+	<key>PlaybackQualityOnCellular</key>
+	<string>모바일 네트워크 이용 시 동영상 화질</string>
+	<key>PlaybackQualityOnCellularDesc</key>
+	<string>모바일 데이터 연결 시 선택한 화질을 자동으로 적용합니다.</string>
+	<key>PlaybackQualityOnWiFi</key>
+	<string>Wi-Fi 이용 시 동영상 화질</string>
+	<key>PlaybackQualityOnWiFiDesc</key>
+	<string>Wi-Fi 연결 시 선택한 화질을 자동으로 적용합니다.</string>
+	<key>PlaybackSpeed</key>
+	<string>재생 속도</string>
+	<key>Player</key>
+	<string>플레이어</string>
+	<key>Player.Actions</key>
+	<string>액션</string>
+	<key>Player.Ambient</key>
+	<string>앰비언트 모드</string>
+	<key>Player.Ambient.Maximum</key>
+	<string>최대</string>
+	<key>Player.Ambient.Medium</key>
+	<string>중간</string>
+	<key>Player.Ambient.Soft</key>
+	<string>부드러움</string>
+	<key>Player.AutoPlayNext</key>
+	<string>다음 동영상 자동 재생</string>
+	<key>Player.ButtonsFirstRow</key>
+	<string>첫 번째 줄 버튼</string>
+	<key>Player.ButtonsSecondRow</key>
+	<string>두 번째 줄 버튼</string>
+	<key>Player.ClosesYouTube</key>
+	<string>YouTube 플레이어를 닫을까요?</string>
+	<key>Player.ClosesYouTube.Message</key>
+	<string>두 플레이어를 동시에 재생하면 예기치 않은 문제가 발생할 수 있습니다. YouTube 플레이어가 닫힙니다.</string>
+	<key>Player.ControlCenter</key>
+	<string>제어 센터</string>
+	<key>Player.DefaultLayout</key>
+	<string>기본 레이아웃</string>
+	<key>Player.Direction.Default</key>
+	<string>기본값</string>
+	<key>Player.Direction.Inverted</key>
+	<string>반전</string>
+	<key>Player.FullscreenDirection</key>
+	<string>전체화면 방향</string>
+	<key>Player.Gestures</key>
+	<string>제스처</string>
+	<key>Player.Interface</key>
+	<string>인터페이스</string>
+	<key>Player.Layout.Adaptive</key>
+	<string>자동 전체화면</string>
+	<key>Player.Layout.Landscape</key>
+	<string>가로 전체화면</string>
+	<key>Player.Layout.PlayerAndList</key>
+	<string>플레이어와 목록</string>
+	<key>Player.Layout.PortraitFullscreen</key>
+	<string>세로 전체화면</string>
+	<key>Player.Live</key>
+	<string>라이브</string>
+	<key>Player.MoreOptions</key>
+	<string>추가 옵션</string>
+	<key>Player.Position</key>
+	<string>%ld / %ld • %@</string>
+	<key>Player.RememberProgress</key>
+	<string>재생 위치 기억</string>
+	<key>Player.RememberProgressPlaylists</key>
+	<string>재생목록에서도 재생 위치 기억</string>
+	<key>Player.Skip.Disabled</key>
+	<string>사용 안 함</string>
+	<key>Player.Skip.Seek</key>
+	<string>빨리 감기 및 되감기</string>
+	<key>Player.Skip.Tracks</key>
+	<string>이전 및 다음</string>
+	<key>Player.SkipButtons</key>
+	<string>건너뛰기 버튼</string>
+	<key>Player.TwoFingerToggle</key>
+	<string>두 손가락으로 재생/일시정지</string>
+	<key>Player.Unplayable</key>
+	<string>이 파일은 재생할 수 없습니다</string>
+	<key>Player.Unplayable.Message</key>
+	<string>이 형식은 기기에서 지원되지 않습니다. H.264로 재인코딩할까요?</string>
+	<key>PlayerNoAsk</key>
+	<string>"질문하기" 버튼 제거</string>
+	<key>PlayerNoAskDesc</key>
+	<string>플레이어 아래의 "질문하기" 버튼을 제거합니다.</string>
+	<key>PlayerNoClip</key>
+	<string>"클립" 버튼 제거</string>
+	<key>PlayerNoClipDesc</key>
+	<string>플레이어 하단의 "클립" 버튼을 제거합니다.</string>
+	<key>PlayerNoDownload</key>
+	<string>"오프라인 저장" 버튼 제거</string>
+	<key>PlayerNoDownloadDesc</key>
+	<string>플레이어 하단의 "오프라인 저장" 버튼을 제거합니다.</string>
+	<key>PlayerNoHype</key>
+	<string>"Hype" 버튼 제거</string>
+	<key>PlayerNoHypeDesc</key>
+	<string>플레이어 하단의 "Hype" 버튼을 제거합니다.</string>
+	<key>PlayerNoRemix</key>
+	<string>"리믹스" 버튼 제거</string>
+	<key>PlayerNoRemixDesc</key>
+	<string>플레이어 하단의 "리믹스" 버튼을 제거합니다.</string>
+	<key>PlayerNoReport</key>
+	<string>"신고" 버튼 제거</string>
+	<key>PlayerNoReportDesc</key>
+	<string>플레이어 하단의 "신고" 버튼을 제거합니다.</string>
+	<key>PlayerNoSave</key>
+	<string>"저장" 버튼 제거</string>
+	<key>PlayerNoSaveDesc</key>
+	<string>플레이어 하단의 "저장" 버튼을 제거합니다.</string>
+	<key>PlayerNoShare</key>
+	<string>"공유" 버튼 제거</string>
+	<key>PlayerNoShareDesc</key>
+	<string>플레이어 하단의 "공유" 버튼을 제거합니다.</string>
+	<key>PlayerNoStopAds</key>
+	<string>"광고 삭제" 버튼 제거</string>
+	<key>PlayerNoStopAdsDesc</key>
+	<string>플레이어 하단의 "광고 삭제" 버튼을 제거합니다.</string>
+	<key>PlayerNoThanks</key>
+	<string>"Thanks" 버튼 제거</string>
+	<key>PlayerNoThanksDesc</key>
+	<string>플레이어 하단의 "Thanks" 버튼을 제거합니다.</string>
+	<key>PlayerNotFound</key>
+	<string>플레이어를 찾을 수 없습니다.</string>
+	<key>PlaylistDownloadFooter</key>
+	<string>미디어 변환과 미디어 및 메타데이터 편집은 다운로드 탭에서 나중에 할 수 있습니다.</string>
+	<key>PlaylistOldMinibar</key>
+	<string>이전 재생목록 미니바</string>
+	<key>PlaylistOldMinibarDesc</key>
+	<string>새로운 플로팅 재생목록 패널을 이전 패널로 교체합니다.</string>
+	<key>PlaylistQualityAV1</key>
+	<string>최고 av1/vp9 • 최대 4K</string>
+	<key>PlaylistQualityAVC</key>
+	<string>최고 avc1 • 최대 1080p</string>
+	<key>PlaylistQualityAudio</key>
+	<string>오디오만 • 원본</string>
+	<key>PlaylistQualityMP3</key>
+	<string>오디오만 • MP3</string>
+	<key>Polish</key>
+	<string>폴란드어 현지화</string>
+	<key>PortraitFullscreen</key>
+	<string>세로 전체화면 모드</string>
+	<key>PortraitFullscreenDesc</key>
+	<string>세로 방향 전체화면 모드를 지원합니다.</string>
+	<key>PostAsImage</key>
+	<string>게시물을 이미지로</string>
+	<key>PostDownloadAction</key>
+	<string>저장 위치...</string>
+	<key>PostDownloadDesc</key>
+	<string>동영상 다운로드가 완료되면 선택한 동작이 실행됩니다.</string>
+	<key>PostManager</key>
+	<string>게시물 정보 저장</string>
+	<key>PostManagerDesc</key>
+	<string>길게 탭하여 게시물 텍스트를 복사하거나 이미지로 저장할 수 있습니다.</string>
+	<key>PreImportMessage</key>
+	<string>이 작업은 현재 환경설정을 선택한 파일의 설정으로 교체합니다.
+
+계속하시겠습니까?</string>
+	<key>Preferences</key>
+	<string>%@ 환경설정</string>
+	<key>PreferredAudio</key>
+	<string>기본 오디오 트랙</string>
+	<key>PreferredCaptions</key>
+	<string>기본 자막</string>
+	<key>PreferredQuality</key>
+	<string>기본 화질</string>
+	<key>PreserveSpeed</key>
+	<string>속도 고정</string>
+	<key>PreserveSpeedDesc</key>
+	<string>제스처 완료 후 조절된 속도를 유지합니다.</string>
+	<key>Preset</key>
+	<string>인코딩 프리셋</string>
+	<key>PresetMedium</key>
+	<string>보통</string>
+	<key>PresetMediumDesc</key>
+	<string>느림 • 작은 용량</string>
+	<key>PresetSkip</key>
+	<string>변환 건너뛰기</string>
+	<key>PresetSkipDesc</key>
+	<string>가장 빠름 • 사진 앱에 저장 불가</string>
+	<key>PresetUltraFast</key>
+	<string>초고속</string>
+	<key>PresetUltraFastDesc</key>
+	<string>빠름 • 큰 용량</string>
+	<key>PresetVeryFast</key>
+	<string>매우 빠름</string>
+	<key>PresetVeryFastDesc</key>
+	<string>균형</string>
+	<key>Preview</key>
+	<string>미리보기</string>
+	<key>PreviewColor</key>
+	<string>미리보기 구간 색상</string>
+	<key>PreviewDesc</key>
+	<string>이 동영상 또는 시리즈의 다른 동영상에서 앞으로 나올 내용을 미리 보여주는 클립 모음으로, 모든 정보가 이후 동영상에서 다시 반복됩니다.</string>
+	<key>PrivateUserID</key>
+	<string>비공개 사용자 ID</string>
+	<key>ProgressBarStyle</key>
+	<string>진행 바 스타일</string>
+	<key>PublicUserID</key>
+	<string>공개 사용자 ID</string>
+	<key>Quality</key>
+	<string>화질</string>
+	<key>RPC.Address</key>
+	<string>서버 주소</string>
+	<key>RPC.AddressDesc</key>
+	<string>데스크톱의 YouTube Plus RPC 앱에 표시된 주소를 입력하세요.</string>
+	<key>RPC.DesktopServerRequired</key>
+	<string>데스크톱 서버에 연결할 수 없습니다. YouTube Plus RPC가 컴퓨터에서 실행 중인지, 두 기기가 같은 Wi-Fi 네트워크에 연결되어 있는지 확인하세요.</string>
+	<key>RPC.DisableServerAlerts</key>
+	<string>서버 알림 비활성화</string>
+	<key>RPC.DisableServerAlertsDesc</key>
+	<string>데스크톱 서버에 연결할 수 없을 때 표시되는 알림을 끕니다.</string>
+	<key>RPC.HowTo</key>
+	<string>설정 방법 (튜토리얼)</string>
+	<key>RPC.Information</key>
+	<string>서버 구성</string>
+	<key>RPC.LocalPermissionRequired</key>
+	<string>로컬 네트워크 접근 권한이 필요합니다. 설정 → YouTube에서 허용해 주세요.</string>
+	<key>RPC.MissingServerAddress</key>
+	<string>Discord RPC 설정에서 서버 주소를 입력해 주세요.</string>
+	<key>RPC.OpenSettings</key>
+	<string>설정 열기</string>
+	<key>RPC.OverlayButton</key>
+	<string>플레이어 오버레이에 버튼 표시</string>
+	<key>RPC.OverlayButtonDesc</key>
+	<string>동영상 플레이어 오버레이에 Discord RPC 토글 버튼을 추가합니다.</string>
+	<key>RcSkipBackward</key>
+	<string>뒤로 건너뛰기</string>
+	<key>RcSkipBackwardDesc</key>
+	<string>제어 센터의 이전 트랙 버튼을 지정한 초 단위로 뒤로 건너뛰기 버튼으로 교체합니다.</string>
+	<key>RcSkipForward</key>
+	<string>앞으로 건너뛰기</string>
+	<key>RcSkipForwardDesc</key>
+	<string>제어 센터의 다음 트랙 버튼을 지정한 초 단위로 앞으로 건너뛰기 버튼으로 교체합니다.</string>
+	<key>RedProgressBar</key>
+	<string>빨간색 진행 바</string>
+	<key>RedProgressBarDesc</key>
+	<string>빨간색 진행 바를 복원합니다.</string>
+	<key>RemoveAds</key>
+	<string>광고 제거</string>
+	<key>RemoveAdsDesc</key>
+	<string>앱 내 광고를 제거합니다.</string>
+	<key>RemoveCast</key>
+	<string>캐스트 버튼 숨기기</string>
+	<key>RemoveCastDesc</key>
+	<string>탐색 바에서 캐스트(화면 전송) 버튼을 숨깁니다.</string>
+	<key>RemoveCommentGuidelines</key>
+	<string>가이드라인 제거</string>
+	<key>RemoveCommentGuidelinesDesc</key>
+	<string>댓글 섹션에서 고정된 가이드라인을 제거합니다.</string>
+	<key>RemoveCommunityPosts</key>
+	<string>커뮤니티 게시물 제거</string>
+	<key>RemoveCommunityPostsDesc</key>
+	<string>피드에서 커뮤니티 게시물을 제거합니다.</string>
+	<key>RemoveDontRecommendMenu</key>
+	<string>"채널 추천 안함" 제거</string>
+	<key>RemoveDontRecommendMenuDesc</key>
+	<string>메뉴에서 "채널 추천 안함" 옵션을 제거합니다.</string>
+	<key>RemoveDownloadMenu</key>
+	<string>"오프라인 저장" 제거</string>
+	<key>RemoveDownloadMenuDesc</key>
+	<string>메뉴에서 "오프라인 저장" 옵션을 제거합니다.</string>
+	<key>RemoveFeedbackMenu</key>
+	<string>"의견 보내기" 제거</string>
+	<key>RemoveFeedbackMenuDesc</key>
+	<string>메뉴에서 "의견 보내기" 옵션을 제거합니다.</string>
+	<key>RemoveHorizontalFeeds</key>
+	<string>가로형 섹션 제거</string>
+	<key>RemoveHorizontalFeedsDesc</key>
+	<string>홈 탭의 모든 가로형 섹션(뉴스, 다시 시청하기, 게시물 모음 등)을 제거합니다.</string>
+	<key>RemoveIndicators</key>
+	<string>탭 표시기 제거</string>
+	<key>RemoveInlineComment</key>
+	<string>인라인 댓글 제거</string>
+	<key>RemoveInlineCommentDesc</key>
+	<string>플레이어 하단의 댓글 섹션을 제거합니다.</string>
+	<key>RemoveLabels</key>
+	<string>탭 라벨 제거</string>
+	<key>RemoveLibraryTab</key>
+	<string>"내 페이지" 탭 제거</string>
+	<key>RemoveLiveVids</key>
+	<string>라이브 동영상 제거</string>
+	<key>RemoveLiveVidsDesc</key>
+	<string>홈 탭에서 라이브 동영상을 제거합니다.</string>
+	<key>RemoveMembersOnly</key>
+	<string>멤버 전용 동영상 제거</string>
+	<key>RemoveMembersOnlyDesc</key>
+	<string>피드에서 채널 멤버 전용 동영상을 제거합니다.</string>
+	<key>RemoveMessages</key>
+	<string>메시지 버튼 숨기기</string>
+	<key>RemoveMessagesDesc</key>
+	<string>탐색 바에서 메시지 버튼을 숨깁니다.</string>
+	<key>RemoveMixPlaylists</key>
+	<string>믹스 제거</string>
+	<key>RemoveMixPlaylistsDesc</key>
+	<string>피드에서 YouTube가 생성한 믹스 재생목록을 제거합니다.</string>
+	<key>RemoveMoreTopics</key>
+	<string>"다른 주제 더 살펴보기" 제거</string>
+	<key>RemoveMoreTopicsDesc</key>
+	<string>피드에서 "다른 주제 더 살펴보기"를 제거합니다.</string>
+	<key>RemoveNotInterestedMenu</key>
+	<string>"관심 없음" 제거</string>
+	<key>RemoveNotInterestedMenuDesc</key>
+	<string>메뉴에서 "관심 없음" 옵션을 제거합니다.</string>
+	<key>RemoveNotifications</key>
+	<string>알림 버튼 숨기기</string>
+	<key>RemoveNotificationsDesc</key>
+	<string>탐색 바에서 알림 버튼을 숨깁니다.</string>
+	<key>RemovePlayLast</key>
+	<string>"현재 재생목록의 마지막으로 재생" 제거</string>
+	<key>RemovePlayLastDesc</key>
+	<string>메뉴에서 "현재 재생목록의 마지막으로 재생" 옵션을 제거합니다.</string>
+	<key>RemovePlayNext</key>
+	<string>"현재 재생목록에서 다음 순서로 재생" 제거</string>
+	<key>RemovePlayNextDesc</key>
+	<string>메뉴에서 "현재 재생목록에서 다음 순서로 재생" 옵션을 제거합니다.</string>
+	<key>RemovePlayOnDifferent</key>
+	<string>"다른 기기에서 재생" 제거</string>
+	<key>RemovePlayOnDifferentDesc</key>
+	<string>메뉴에서 "다른 기기에서 재생" 옵션을 제거합니다.</string>
+	<key>RemovePlayables</key>
+	<string>YouTube 게임 룸 제거</string>
+	<key>RemovePlayablesDesc</key>
+	<string>피드에서 YouTube 게임 룸(미니 게임)을 제거합니다.</string>
+	<key>RemovePlaylists</key>
+	<string>재생목록 제거</string>
+	<key>RemovePlaylistsDesc</key>
+	<string>피드에서 재생목록 카드를 제거합니다.</string>
+	<key>RemoveRemixMenu</key>
+	<string>"리믹스" 제거</string>
+	<key>RemoveRemixMenuDesc</key>
+	<string>메뉴에서 "리믹스" 옵션을 제거합니다.</string>
+	<key>RemoveReportMenu</key>
+	<string>"신고" 제거</string>
+	<key>RemoveReportMenuDesc</key>
+	<string>메뉴에서 "신고" 옵션을 제거합니다.</string>
+	<key>RemoveSaveToPlaylistMenu</key>
+	<string>"재생목록에 저장" 제거</string>
+	<key>RemoveSaveToPlaylistMenuDesc</key>
+	<string>메뉴에서 "재생목록에 저장" 옵션을 제거합니다.</string>
+	<key>RemoveSearch</key>
+	<string>검색 버튼 숨기기</string>
+	<key>RemoveSearchDesc</key>
+	<string>탐색 바에서 검색 버튼을 숨깁니다.</string>
+	<key>RemoveSegments</key>
+	<string>구간 제거</string>
+	<key>RemoveShareMenu</key>
+	<string>"공유" 제거</string>
+	<key>RemoveShareMenuDesc</key>
+	<string>메뉴에서 "공유" 옵션을 제거합니다.</string>
+	<key>RemoveShortsLive</key>
+	<string>라이브 동영상 제거</string>
+	<key>RemoveShortsLiveDesc</key>
+	<string>피드에서 라이브 동영상을 제거합니다.</string>
+	<key>RemoveShortsPosts</key>
+	<string>게시물 제거</string>
+	<key>RemoveShortsPostsDesc</key>
+	<string>피드에서 게시물을 제거합니다.</string>
+	<key>RemoveTab</key>
+	<string>탭 제거</string>
+	<key>RemoveUpcomingLives</key>
+	<string>예정된 라이브 스트림 제거</string>
+	<key>RemoveUpcomingLivesDesc</key>
+	<string>피드에서 예정된 스트림 공지를 제거합니다.</string>
+	<key>RemoveVoiceSearch</key>
+	<string>음성 검색 버튼 숨기기</string>
+	<key>RemoveVoiceSearchDesc</key>
+	<string>탐색 바에서 음성 검색 버튼을 숨깁니다.</string>
+	<key>RemoveWatchLaterMenu</key>
+	<string>"나중에 볼 동영상에 저장" 제거</string>
+	<key>RemoveWatchLaterMenuDesc</key>
+	<string>메뉴에서 "나중에 볼 동영상에 저장" 옵션을 제거합니다.</string>
+	<key>RemoveYTMMenu</key>
+	<string>"YouTube Music" 제거</string>
+	<key>RemoveYTMMenuDesc</key>
+	<string>메뉴에서 "YouTube Music으로 듣기" 옵션을 제거합니다.</string>
+	<key>RemovingSegments</key>
+	<string>구간 제거 중…</string>
+	<key>ReplaceDownloadMenu</key>
+	<string>메뉴의 "다운로드" 교체</string>
+	<key>ReplaceDownloadMenuDesc</key>
+	<string>기본 다운로드 창 대신 YTPlus 다운로드 양식을 엽니다.</string>
+	<key>ReplacePrevNext</key>
+	<string>빨리 감기/되감기 버튼</string>
+	<key>ReplacePrevNextDesc</key>
+	<string>오버레이의 이전/다음 동영상 버튼을 빨리 감기/되감기 버튼으로 교체합니다.</string>
+	<key>RequiresReencoding</key>
+	<string>재인코딩 필요</string>
+	<key>ResetMessage</key>
+	<string>이 작업은 YTPlus 설정을 초기화하고 YouTube를 종료합니다.
+
+계속하시겠습니까?</string>
+	<key>ResetOrder</key>
+	<string>순서 초기화</string>
+	<key>ResetSettings</key>
+	<string>기본 설정으로 초기화</string>
+	<key>ResetSpeed</key>
+	<string>초기화</string>
+	<key>RestrictShorts</key>
+	<string>Shorts 제한</string>
+	<key>RestrictShortsDesc</key>
+	<string>피드에 표시되는 Shorts 수를 10~15개로 제한합니다. 피드를 끝없이 스크롤하는 습관을 방지하는 데 유용합니다.</string>
+	<key>RetryLogin</key>
+	<string>우회 방법이 활성화되었습니다.
+
+다시 시도해 주세요.</string>
+	<key>RightSide</key>
+	<string>오른쪽</string>
+	<key>RightSideGesture</key>
+	<string>오른쪽 제스처</string>
+	<key>RightSideGestureDesc</key>
+	<string>화면 오른쪽에서 위아래로 스와이프하여 선택한 설정을 조절합니다.</string>
+	<key>Save</key>
+	<string>저장</string>
+	<key>SaveCaptions</key>
+	<string>자막 저장</string>
+	<key>SaveCommentAsImage</key>
+	<string>댓글을 이미지로 저장</string>
+	<key>SaveCurrentImage</key>
+	<string>현재 이미지 저장</string>
+	<key>SaveImage</key>
+	<string>이미지 저장</string>
+	<key>SavePostAsImage</key>
+	<string>게시물을 이미지로 저장</string>
+	<key>SaveProfilePhoto</key>
+	<string>프로필 사진 저장</string>
+	<key>SaveProfilePhotoDesc</key>
+	<string>길게 탭하여 프로필 사진을 사진 앱에 저장합니다.</string>
+	<key>SaveProfilePicture</key>
+	<string>프로필 사진 저장</string>
+	<key>SaveToDownloads</key>
+	<string>다운로드</string>
+	<key>SaveToPhotos</key>
+	<string>사진 앱에 저장</string>
+	<key>SaveToPrivate</key>
+	<string>비공개 섹션</string>
+	<key>Saved</key>
+	<string>사진에 저장됨</string>
+	<key>Sb.AddSegment</key>
+	<string>구간 추가</string>
+	<key>Sb.Alphabetical</key>
+	<string>알파벳순 (A-Z)</string>
+	<key>Sb.AlphabeticalRev</key>
+	<string>역순 (Z-A)</string>
+	<key>Sb.Ask</key>
+	<string>매번 묻기</string>
+	<key>Sb.Category</key>
+	<string>카테고리</string>
+	<key>Sb.ChangeCategory</key>
+	<string>카테고리 변경</string>
+	<key>Sb.Channels</key>
+	<string>채널</string>
+	<key>Sb.ChannelsHere</key>
+	<string>화이트리스트 채널이 여기 표시됩니다.</string>
+	<key>Sb.ConfirmTitle</key>
+	<string>이 구간을 제출할까요?</string>
+	<key>Sb.Disable</key>
+	<string>비활성화</string>
+	<key>Sb.Display</key>
+	<string>플레이어에 표시</string>
+	<key>Sb.Downvote</key>
+	<string>싫어요</string>
+	<key>Sb.ExistingSegments</key>
+	<string>기존 구간</string>
+	<key>Sb.HighlightNoEnd</key>
+	<string>하이라이트에는 필요 없음</string>
+	<key>Sb.LeaveLandscape</key>
+	<string>구간을 제출하려면 가로 모드를 해제하세요.</string>
+	<key>Sb.MarkHere</key>
+	<string>탭하여 현재 시간 표시</string>
+	<key>Sb.NewSegment</key>
+	<string>새 구간</string>
+	<key>Sb.Newest</key>
+	<string>최신순</string>
+	<key>Sb.NotChosen</key>
+	<string>선택 안 됨</string>
+	<key>Sb.Oldest</key>
+	<string>오래된순</string>
+	<key>Sb.RemoveSegment</key>
+	<string>구간 제거</string>
+	<key>Sb.SegmentEnd</key>
+	<string>구간 종료</string>
+	<key>Sb.SegmentStart</key>
+	<string>구간 시작</string>
+	<key>Sb.Skip</key>
+	<string>자동 건너뛰기</string>
+	<key>Sb.SkipTo</key>
+	<string>구간으로 이동</string>
+	<key>Sb.Submit</key>
+	<string>제출</string>
+	<key>Sb.SubmitDuplicate</key>
+	<string>이 구간은 이미 제출되었습니다</string>
+	<key>Sb.SubmitInvalid</key>
+	<string>먼저 카테고리와 양쪽 경계를 모두 입력하세요.</string>
+	<key>Sb.SubmitRejected</key>
+	<string>자동 검토에서 이 제출을 거부했습니다.</string>
+	<key>Sb.SubmitTooOften</key>
+	<string>제출 횟수가 너무 많습니다. 나중에 다시 시도해 주세요.</string>
+	<key>Sb.Submitted</key>
+	<string>구간이 제출되었습니다</string>
+	<key>Sb.Submitting</key>
+	<string>제출 중…</string>
+	<key>Sb.UndoVote</key>
+	<string>투표 취소</string>
+	<key>Sb.Upvote</key>
+	<string>좋아요</string>
+	<key>Sb.VoteSent</key>
+	<string>투표 완료</string>
+	<key>Sb.Whitelist</key>
+	<string>화이트리스트 채널</string>
+	<key>Sb.Whitelisted</key>
+	<string>화이트리스트에 추가됨</string>
+	<key>SbAddToWhitelist</key>
+	<string>화이트리스트에 추가</string>
+	<key>SbPlayerButton</key>
+	<string>오버레이에 버튼 표시</string>
+	<key>SbPlayerButtonDesc</key>
+	<string>플레이어 오버레이에 SponsorBlock 버튼을 추가합니다. SponsorBlock이 꺼져 있어도 계속 표시되므로 플레이어에서 바로 켜고 끌 수 있습니다.</string>
+	<key>SbRemoveFromWhitelist</key>
+	<string>화이트리스트에서 제거</string>
+	<key>SbWhitelist</key>
+	<string>화이트리스트</string>
+	<key>SbWhitelistChannel</key>
+	<string>이 채널 화이트리스트에 추가</string>
+	<key>ScrollToNext</key>
+	<string>다음으로 이동</string>
+	<key>ScrubberColor</key>
+	<string>스크러버 색상</string>
+	<key>Search</key>
+	<string>검색</string>
+	<key>SeekAnywhere</key>
+	<string>스와이프로 탐색</string>
+	<key>SeekAnywhereDesc</key>
+	<string>좌우 스와이프로 재생 위치를 조절합니다.</string>
+	<key>SeekAnywhereFeed</key>
+	<string>피드 플레이어에서 탐색</string>
+	<key>SeekAnywhereFeedDesc</key>
+	<string>피드 동영상에서 좌우 스와이프로 재생 위치를 조절합니다.</string>
+	<key>SeekMethod</key>
+	<string>탐색 방식</string>
+	<key>SeekMethodDesc</key>
+	<string>독립형: 전체 동영상 길이에 걸쳐 자유롭고 빠르게 탐색합니다. 탐색 감도만 적용됩니다.
+
+길이 비례형: 동영상 길이와 탐색 감도에 따라 스크롤 강도가 달라집니다. 긴 동영상에서 큰 구간을 건너뛰는 것을 방지하는 데 유용합니다.</string>
+	<key>SeekSensitivity</key>
+	<string>탐색 감도</string>
+	<key>SegmentDetected</key>
+	<string>%@ 감지됨.
+%@</string>
+	<key>SegmentSkipAudio</key>
+	<string>오디오 알림</string>
+	<key>SegmentSkipAudioDesc</key>
+	<string>구간을 건너뛸 때 오디오 알림을 재생합니다.</string>
+	<key>SegmentSkipFeedback</key>
+	<string>햅틱 피드백</string>
+	<key>SegmentSkipFeedbackDesc</key>
+	<string>구간을 건너뛸 때 햅틱 피드백을 재생합니다.</string>
+	<key>SegmentSkipped</key>
+	<string>%@ 건너뜀</string>
+	<key>Segments</key>
+	<string>구간</string>
+	<key>SegmentsInFeedPlayer</key>
+	<string>피드에서 구간 표시</string>
+	<key>SegmentsInFeedPlayerDesc</key>
+	<string>피드 플레이어의 진행 바에 색상으로 구간을 표시합니다.</string>
+	<key>SegmentsInMiniPlayer</key>
+	<string>미니 플레이어에서 구간 표시</string>
+	<key>SegmentsInMiniPlayerDesc</key>
+	<string>미니 플레이어의 진행 바에 색상으로 구간을 표시합니다.</string>
+	<key>Select</key>
+	<string>선택</string>
+	<key>SelectAction</key>
+	<string>동작 선택</string>
+	<key>SelectAll</key>
+	<string>전체 선택</string>
+	<key>SelectAudioTrack</key>
+	<string>오디오 트랙 선택</string>
+	<key>SelectCaption</key>
+	<string>자막 선택</string>
+	<key>SelectCustomAnimation</key>
+	<string>사용자 설정 애니메이션 선택</string>
+	<key>Selected</key>
+	<string>선택</string>
+	<key>SelectedMedia</key>
+	<string>선택한 미디어</string>
+	<key>SelfPromo</key>
+	<string>무보수/자체 홍보</string>
+	<key>SelfPromoColor</key>
+	<string>자체 홍보 구간 색상</string>
+	<key>SelfPromoDesc</key>
+	<string>자체 홍보: 크리에이터 자신과 직접 관련된 제품 또는 서비스를 홍보하는 구간입니다.
+무보수: 해당 홍보에 대해 크리에이터는 어떠한 보상도 받지 않습니다.</string>
+	<key>Settings</key>
+	<string>설정</string>
+	<key>Share</key>
+	<string>공유</string>
+	<key>Shorts</key>
+	<string>Shorts</string>
+	<key>ShortsInterface</key>
+	<string>인터페이스</string>
+	<key>ShortsModeTurnedOff</key>
+	<string>Shorts 전용 모드가 해제되었습니다.</string>
+	<key>ShortsOnlyMode</key>
+	<string>Shorts 전용 모드</string>
+	<key>ShortsOnlyModeDesc</key>
+	<string>YouTube 기능을 Shorts 시청으로만 제한합니다.</string>
+	<key>ShortsOnlyWarning</key>
+	<string>이 모드를 활성화하시겠습니까?
+
+이 모드에서는 Shorts 동영상만 시청할 수 있으며 다른 기능을 사용할 수 없습니다.
+
+(팁: Shorts 화면을 두 손가락으로 길게 누르면 Shorts 전용 모드를 해제할 수 있습니다.)</string>
+	<key>ShortsProgress</key>
+	<string>진행 바 표시</string>
+	<key>ShortsProgressDesc</key>
+	<string>Shorts 오버레이에 진행 바를 표시합니다.</string>
+	<key>ShortsToRegular</key>
+	<string>Shorts를 일반 동영상으로 재생</string>
+	<key>ShortsToRegularDesc</key>
+	<string>Shorts 동영상을 일반 동영상으로 재생합니다.</string>
+	<key>Show</key>
+	<string>표시</string>
+	<key>ShowCurrentImage</key>
+	<string>현재 이미지 보기</string>
+	<key>ShowNotifications</key>
+	<string>알림 표시</string>
+	<key>ShowNotificationsDesc</key>
+	<string>자동으로 건너뛴 구간에 대한 알림을 표시합니다. 수동 건너뛰기가 필요한 카테고리의 알림은 항상 표시됩니다.</string>
+	<key>ShowProfilePicture</key>
+	<string>프로필 사진 보기</string>
+	<key>ShowThumbnail</key>
+	<string>썸네일 보기</string>
+	<key>SkipAlertDuration</key>
+	<string>건너뛰기 알림 표시 시간</string>
+	<key>SkipLogInAlert</key>
+	<string>로그인 알림 숨기기</string>
+	<key>SkipSegment</key>
+	<string>이 구간을 건너뛰시겠습니까?</string>
+	<key>SkipToHighlight</key>
+	<string>하이라이트로 건너뛰기</string>
+	<key>SkipToSegment</key>
+	<string>하이라이트로 이동하시겠습니까?</string>
+	<key>SkippedToSegment</key>
+	<string>%@(으)로 이동했습니다</string>
+	<key>SleepTimer</key>
+	<string>취침 타이머</string>
+	<key>SleepTimer.AddTime</key>
+	<string>시간 추가</string>
+	<key>SleepTimer.ChapterPassed</key>
+	<string>이미 재생됨</string>
+	<key>SleepTimer.Dismiss</key>
+	<string>닫기</string>
+	<key>SleepTimer.EndAt</key>
+	<string>종료 시간...</string>
+	<key>SleepTimer.EndOfVideo</key>
+	<string>동영상 끝</string>
+	<key>SleepTimer.Message</key>
+	<string>어떤 동작을 원하시나요?</string>
+	<key>SleepTimer.SelectChapter</key>
+	<string>챕터 선택</string>
+	<key>SleepTimer.SelectNewTime</key>
+	<string>새 시간 선택</string>
+	<key>SleepTimer.SelectTime</key>
+	<string>시간 선택</string>
+	<key>SleepTimer.Start</key>
+	<string>시작</string>
+	<key>SleepTimer.StopMessage</key>
+	<string>취침 타이머가 종료되었습니다. 이미 주무시고 계시기를 바랍니다. 아직 주무시지 않는다면 타이머에 시간을 더 추가할 수 있습니다.
+
+좋은 꿈 꾸세요</string>
+	<key>SleepTimer.TurnOff</key>
+	<string>끄기</string>
+	<key>SleepTimerDesc</key>
+	<string>오버레이와 탭 바 길게 누르기 메뉴에 취침 타이머 버튼을 표시합니다.</string>
+	<key>SlowerConversion</key>
+	<string>느린 변환</string>
+	<key>SolidColor</key>
+	<string>단색</string>
+	<key>SortType</key>
+	<string>정렬 기준</string>
+	<key>Spanish</key>
+	<string>스페인어 현지화</string>
+	<key>SpecialThanks</key>
+	<string>특별 감사</string>
+	<key>SpecialThanks.Test</key>
+	<string>트윅 테스트에 귀중한 기여를 해주신 분</string>
+	<key>SpeedByLongTap</key>
+	<string>Shorts 재생 속도 높이기</string>
+	<key>SpeedByLongTapDesc</key>
+	<string>화면의 특정 부분을 길게 눌러 재생 속도를 높일 수 있습니다.</string>
+	<key>SpeedControls</key>
+	<string>재생 속도 조절</string>
+	<key>SpeedControlsDesc</key>
+	<string>오버레이에 재생 속도 조절 버튼을 표시합니다.</string>
+	<key>SpeedPreserved</key>
+	<string>%@ 속도로 고정됨</string>
+	<key>Sponsor</key>
+	<string>스폰서</string>
+	<key>SponsorColor</key>
+	<string>스폰서 구간 색상</string>
+	<key>SponsorDesc</key>
+	<string>크리에이터와 직접 관련 없는 제품 또는 서비스를 홍보하는 부분입니다. 크리에이터는 금전적 보상 또는 무료 제품을 받습니다.</string>
+	<key>StableVolume</key>
+	<string>볼륨 안정화</string>
+	<key>Standard</key>
+	<string>표준</string>
+	<key>Startup</key>
+	<string>시작 탭</string>
+	<key>StartupAnimation</key>
+	<string>시작 애니메이션</string>
+	<key>StartupAnimationDesc</key>
+	<string>YouTube 시작 로딩 애니메이션을 표시합니다.</string>
+	<key>StickSortComments</key>
+	<string>댓글 정렬 헤더 고정</string>
+	<key>StickSortCommentsDesc</key>
+	<string>댓글 정렬 헤더(인기순, 최신순)를 고정하여 스크롤 시 사라지지 않도록 합니다.</string>
+	<key>StickyNavbar</key>
+	<string>탐색 바 고정</string>
+	<key>StickyNavbarDesc</key>
+	<string>아래로 스크롤할 때 탐색 바가 항상 표시되도록 고정합니다.</string>
+	<key>StockVolumeHUD</key>
+	<string>시스템 볼륨 HUD</string>
+	<key>StockVolumeHUDDesc</key>
+	<string>전체화면에서 시스템 볼륨 HUD를 표시합니다.</string>
+	<key>Stop</key>
+	<string>정지</string>
+	<key>SubmitSegments</key>
+	<string>구간 제출</string>
+	<key>SupportDevelopment</key>
+	<string>개발 지원</string>
+	<key>SupportDevelopmentDesc</key>
+	<string>YTPlus가 마음에 드신다면 아래 방법 중 편한 방법으로 개발을 지원해 주세요.
+감사합니다❤</string>
+	<key>SuppressUnmute</key>
+	<string>볼륨 버튼으로 미리보기 음소거 해제 방지</string>
+	<key>SuppressUnmuteDesc</key>
+	<string>볼륨 버튼으로 인라인 미리보기의 음소거가 해제되지 않도록 합니다.</string>
+	<key>TabIcon</key>
+	<string>탭 아이콘</string>
+	<key>TabName</key>
+	<string>탭 이름</string>
+	<key>Tabbar</key>
+	<string>탭 바</string>
+	<key>TabsCountRestricted</key>
+	<string>활성 탭은 최대 6개까지 허용됩니다.</string>
+	<key>TapToReveal</key>
+	<string>탭하여 표시</string>
+	<key>TapToSeek</key>
+	<string>탭으로 탐색</string>
+	<key>TapToSeekDesc</key>
+	<string>진행 바를 탭하여 원하는 위치로 빠르게 이동합니다.</string>
+	<key>Toast.Brightness</key>
+	<string>밝기</string>
+	<key>Toast.PlaybackSpeed</key>
+	<string>재생 속도</string>
+	<key>Toast.Volume</key>
+	<string>볼륨</string>
+	<key>Translate</key>
+	<string>번역</string>
+	<key>Translate.Failed</key>
+	<string>번역기를 지금 사용할 수 없습니다. 나중에 다시 시도해 주세요.</string>
+	<key>Translate.TooManyRequests</key>
+	<string>구글에서 번역기 요청을 제한하고 있습니다. 잠시 후 다시 시도해 주세요.</string>
+	<key>TranslateComment</key>
+	<string>댓글 번역</string>
+	<key>TranslatePost</key>
+	<string>게시물 번역</string>
+	<key>Translated</key>
+	<string>번역됨</string>
+	<key>TranslatedAutoGen</key>
+	<string>자동 번역됨</string>
+	<key>Translating</key>
+	<string>번역 중...</string>
+	<key>Translation</key>
+	<string>번역</string>
+	<key>TranslucentBar</key>
+	<string>반투명 탭 바</string>
+	<key>Turkish</key>
+	<string>튀르키예어 현지화</string>
+	<key>TwoFingerPanToBrightness</key>
+	<string>밝기 조절</string>
+	<key>TwoFingerPanToBrightnessDesc</key>
+	<string>두 손가락으로 위아래로 슬라이드하여 화면 밝기를 조절합니다.</string>
+	<key>TwoFingerTapToPause</key>
+	<string>두 손가락으로 일시정지</string>
+	<key>TwoFingerTapToPauseDesc</key>
+	<string>두 손가락으로 화면을 탭하여 재생/일시정지합니다.</string>
+	<key>UC-9-kyTW8ZkZNDHQJ6FgpwQ</key>
+	<string>음악</string>
+	<key>UC4R8DWoMoI7CAwX8_LjQHig</key>
+	<string>라이브</string>
+	<key>UCEgdi0XIXXZ-qJOFPf4JSKw</key>
+	<string>스포츠</string>
+	<key>UCOpNcN46UbXVtpKMrmU4Abg</key>
+	<string>게임</string>
+	<key>UnderPlayer</key>
+	<string>플레이어 하단</string>
+	<key>Undo</key>
+	<string>실행 취소</string>
+	<key>Unskip</key>
+	<string>건너뛰기 해제</string>
+	<key>UnskipAlertDuration</key>
+	<string>건너뛰기 해제 알림 표시 시간</string>
+	<key>Update.Dismiss</key>
+	<string>닫기</string>
+	<key>Update.Message</key>
+	<string>새 버전을 사용할 수 있습니다.</string>
+	<key>Update.Repo</key>
+	<string>웹 저장소</string>
+	<key>Update.Skip</key>
+	<string>이 버전 건너뛰기</string>
+	<key>UpdatePreferences</key>
+	<string>업데이트</string>
+	<key>VLWL</key>
+	<string>나중에 볼 동영상</string>
+	<key>VideoEndTime</key>
+	<string>재생 종료 시간 표시</string>
+	<key>VideoEndTimeDesc</key>
+	<string>플레이어 바에 동영상 재생 종료 시간을 추가합니다.</string>
+	<key>VideoTooLong</key>
+	<string>동영상은 10초를 초과할 수 없습니다.</string>
+	<key>Vietnamese</key>
+	<string>베트남어 현지화</string>
+	<key>VisitGithub</key>
+	<string>GitHub 저장소</string>
+	<key>VisitGithubDesc</key>
+	<string>저장소에 별을 주거나 기능 요청 및 문제를 신고하세요.</string>
+	<key>VisitTelegram</key>
+	<string>Telegram 채널</string>
+	<key>VisitTelegramDesc</key>
+	<string>최신 앱 업데이트 소식을 받아보세요.</string>
+	<key>Warning</key>
+	<string>경고</string>
+	<key>Welcome.Clean</key>
+	<string>깔끔한 인터페이스</string>
+	<key>Welcome.CleanDesc</key>
+	<string>피드, 플레이어, Shorts에서 광고와 불필요한 요소를 제거하세요.</string>
+	<key>Welcome.Download</key>
+	<string>다운로드</string>
+	<key>Welcome.DownloadDesc</key>
+	<string>동영상, Shorts, 음악, 재생목록 전체까지 원하는 화질로 다운로드하세요. 저장한 항목은 모두 전용 탭에서 관리됩니다.</string>
+	<key>Welcome.Player</key>
+	<string>전용 플레이어</string>
+	<key>Welcome.PlayerDesc</key>
+	<string>제스처와 유연한 컨트롤을 갖춘 모든 기능의 플레이어로, 온라인과 오프라인 시청 모두 지원합니다.</string>
+	<key>Welcome.Settings</key>
+	<string>유연한 설정</string>
+	<key>Welcome.SettingsDesc</key>
+	<string>탭 바, 버튼 순서, OLED 테마, Liquid Glass 등 — 모두 설정의 YouTube Plus 섹션에 있습니다.</string>
+	<key>Welcome.SponsorBlock</key>
+	<string>SponsorBlock</string>
+	<key>Welcome.SponsorBlockDesc</key>
+	<string>구간을 건너뛰고, 직접 구간을 제출하고, 기존 구간에 투표할 수 있습니다.</string>
+	<key>Welcome.Subtitle</key>
+	<string>익숙한 YouTube를 더 아늑하게</string>
+	<key>Yes</key>
+	<string>예</string>
+	<key>YtlButtonPosition</key>
+	<string>다운로드 버튼 위치</string>
+	<key>sb_filler</key>
+	<string>잡담 구간</string>
+	<key>sb_interaction</key>
+	<string>상호작용 구간</string>
+	<key>sb_intro</key>
+	<string>인트로 구간</string>
+	<key>sb_music_offtopic</key>
+	<string>비음악 구간</string>
+	<key>sb_outro</key>
+	<string>최종 화면 구간</string>
+	<key>sb_poi_highlight</key>
+	<string>하이라이트</string>
+	<key>sb_preview</key>
+	<string>미리보기 구간</string>
+	<key>sb_selfpromo</key>
+	<string>자체 홍보 구간</string>
+	<key>sb_sponsor</key>
+	<string>스폰서 구간</string>
+</dict>
+</plist>
